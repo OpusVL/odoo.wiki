@@ -3,6 +3,7 @@ Welcome to the Odoo technical wiki
 * [[Contributing]]
 * [[Developer Tutorial]]
 * [[Developer Reference]]
+* [[Branches and Merges]]
 * [[GitHub Transition]] summary page.
 
 Useful pull request filters
