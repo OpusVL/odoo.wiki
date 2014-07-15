@@ -5,11 +5,6 @@ Welcome to the Odoo technical wiki
 * [[Developer Reference]]
 * [[GitHub Transition]] summary page.
 
-Odoo employee topics
-
-* [[Branches and Merges]]
-* [[Teams]]
-
 Useful pull request filters
 
 - [External pull requests](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARDWIP+-label%3AOE&state=open&type=Issues)
@@ -31,3 +26,8 @@ Useful non pull request issue filters
   - invalid
   - wontfix
   - duplicate
+
+Odoo employees topics
+
+* [[Branches and Merges]]
+* [[Teams]]
