@@ -11,7 +11,7 @@ Please click on each topic to see more details.
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
 | [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
-| [Merge Proposals](#merge-proposals)           |  <pre>In Progress</pre>     | LP MPs will stay on LP. New ones = Pull Requests on GitHub.          |
+| [Merge Proposals](#merge-proposals)           |  <pre>Done</pre>     | LP MPs stay on LP. New ones = Pull Requests on GitHub.          |
 | [Translations](#translations)          |  <pre>In Progress</pre>         | Translations managed on LP until v8 release. GitHub translations will be synced on Launchpad soon. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
 | [Apps](#apps)            | <pre>In Progress</pre>      | The Apps platform will soon be updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
@@ -112,9 +112,9 @@ It will still be possible to search through the old LP bug reports via google or
 
 
 # Merge Proposals
-Similarly to bug reports, existing LP Merge Proposals will stay on LP and should not be automatically transferred to GitHub. This will keep them next to the bugs they reference. Whenever such a MP is merged it will be forwarded to GitHub using [this script](https://github.com/odoo/odoo/blob/master/README.md#migration-from-bazaar).
+Similarly to bug reports, existing LP Merge Proposals stay on LP and should not be automatically transferred to GitHub. This will keep them next to the bugs they reference. Whenever such a MP is merged it will be forwarded to GitHub using [this script](https://github.com/odoo/odoo/blob/master/README.md#migration-from-bazaar).
 
-Internal Odoo branches (bugfixes and new features from Odoo R&D) will be created in the new [odoo-dev](https://github.com/odoo-dev/odoo) repository and merged using Pull Requests.
+Internal Odoo branches (bugfixes and new features from Odoo R&D) are now created in the new [odoo-dev](https://github.com/odoo-dev/odoo) repository and merged using Pull Requests.
 
 New contributions should come in the form of GitHub pull requests, which will automatically open new issues in the Odoo bugtracker. Have a look at the [GitHub documentation](https://help.github.com/articles/using-pull-requests) for more info. Please be extra careful with the target branch selection (as in LP, it will default to trunk/master).
 
