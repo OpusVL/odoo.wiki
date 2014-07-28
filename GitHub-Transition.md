@@ -15,7 +15,7 @@ Please click on each topic to see more details.
 | [Translations](#translations)          |  <pre>In Progress</pre>         | Translations managed on LP until v8 release. GitHub translations will be synced on Launchpad soon. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
 | [Apps](#apps)            | <pre>In Progress</pre>      | The Apps platform will soon be updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
-| [Mailing Lists](#mailing-lists)         | <pre>In Progress</pre>      | To be migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists |
+| [Mailing Lists](#mailing-lists)         | <pre>In Beta</pre>      | To be migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists |
 | [Tech/Comm Doc](#technical--community-documentation)             | <pre>In Progress</pre>      | Will move to [Odoo wiki](https://github.com/odoo/odoo/wiki) or .rst/.md files on GitHub. Tech memento as well.   |
 | [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | Will be updated for v8 and posted in the form of editable FAQ entries (cookbook style) on [Help](http://help.odoo.com) | 
 
