@@ -5,7 +5,7 @@ Welcome to the Odoo technical wiki
 * [[Developer Reference]]
 * [[GitHub Transition]] summary page.
 
-Useful pull request filters
+## Useful pull request filters
 
 - [External pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+is%3Aopen)
     - [to process](https://github.com/odoo/odoo/pulls?q=is%3Apr+no%3Alabel)
@@ -13,14 +13,13 @@ Useful pull request filters
 - [Odoo Enterprise pull request](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3AOE+is%3Aopen+)
 - [Odoo Internal RD pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3ARDWIP+is%3Aopen+) 
 
-Useful issue filters
+## Useful issue filters
 
-- Issues
-  - [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
-  - [Qualified: confirmed](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Aconfirmed)
-  - [Qualified: wishlist](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Awishlist)
+- [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
+- [Qualified: confirmed](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Aconfirmed)
+- [Qualified: wishlist](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Awishlist)
 
-Odoo employees topics
+## Odoo employees topics
 
 * [[Branches and Merges]]
 * [[Teams]]
