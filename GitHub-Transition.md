@@ -52,7 +52,7 @@ The branches of the main series are all present in the new repo under their usua
 
 The commit messages of all revisions converted from bzr have been updated to include the **Launchpad bug URLs** (when present) as well as the **bzr rev-id**. Here is [an example](https://github.com/odoo/odoo/commit/8f43b7).
 
-**To be discussed**: the authoritative branch for series 8.0 and later will definitely be on GitHub, but it is not 100% sure yet it will be the same for 7.0 and earlier. It could make sense to keep the official 7.0 branch on Launchpad, as this was currently the reference for all users. It will be a problem for bug reports and pull requests on GitHub that target 7.0 though, so it is not an ideal solution, and will require some amount of synchronization in any case.
+**Important**: the authoritative branch for series 7.0 and later are those on GitHub. It would be too complicated for bug reports and pull requests on GitHub if that was not the case. Launchpad branches are not kept updated.
 
 ## Migrating existing checkouts
 The first step is to checkout the new odoo repo:
@@ -95,9 +95,9 @@ The source code for the new runbot is available [here](https://github.com/odoo/o
 The [old Runbot](http://runbot.openerp.com) (v7) is still available for all Launchpad-based branches.
 
 # Nightly
-[Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to build against the latest version from the GitHub repository instead of the current bzr branches.
+[Nightly builds](http://nightly.odoo.com) and official installers for 8.0 have been updated to build against the latest version from the GitHub repository (using the [build scripts](https://github.com/odoo/odoo/tree/master/setup) from the main repository). The Debian, RPM, and source formats are available, Windows installers are coming soon.
 
-In the mean time the ``trunk`` builds are not published anymore, and it is as well because they would be terribly outdated anyway.
+The other installers will be updated soon, and are currently still built from Launchpad source.
 
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep separate namespaces.
