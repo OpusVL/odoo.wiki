@@ -9,7 +9,7 @@ Please click on each topic to see more details.
 | [Source Code](#source-code)           |  <pre>Done</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk from 900MB to 400MB. <br/> 7.0 on LP might receive GitHub replays for a limited time. |
 | [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
-| [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
+| [Nightly](#nightly)            | <pre>In Progress</pre>      | Install packages for 8.0 built from GitHub source are available at [Nightly](http://nightly.odoo.com) (Debian/RPM/Source, Windows coming soon)| 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
 | [Merge Proposals](#merge-proposals)           |  <pre>Done</pre>     | LP MPs stay on LP. New ones = Pull Requests on GitHub.          |
 | [Translations](#translations)          |  <pre>In Progress</pre>         | Translations managed on LP until v8 release. GitHub translations will be synced on Launchpad soon. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
