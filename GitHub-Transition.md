@@ -12,7 +12,7 @@ Please click on each topic to see more details.
 | [Nightly](#nightly)            | <pre>In Progress</pre>      | Install packages for 8.0 built from GitHub source are available at [Nightly](http://nightly.odoo.com) (Debian/RPM/Source, Windows coming soon)| 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
 | [Merge Proposals](#merge-proposals)           |  <pre>Done</pre>     | LP MPs stay on LP. New ones = Pull Requests on GitHub.          |
-| [Translations](#translations)          |  <pre>In Progress</pre>         | Translations managed on LP until v8 release. GitHub translations will be synced on Launchpad soon. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
+| [Translations](#translations)          |  <pre>In Progress</pre>         | Translators [actively working](#translations) on v8 on LP until release. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
 | [Apps](#apps)            | <pre>In Progress</pre>      | The Apps platform will soon be updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
 | [Mailing Lists](#mailing-lists)         | <pre>In Beta</pre>      | To be migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists |
