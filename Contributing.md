@@ -62,6 +62,12 @@ XML files (views, menus, default data, etc.) should only be changed if inevitabl
 * A bugfix must not require updating the source code of 2 different modules at the same time, (or server and addons at the same time). As of v7 the embedded 1-click update system may selectively update modules (including base) without re-downloading the source of all modules.
 * Critical security fixes must not depend on an explicit module update to take effect, they must work with a simple pull + restart
 
+How can I translate odoo in my language?
+----------------------------------------
+The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations of odoo.
+
+The translations are currently still handled on Launchpad. See [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details.
+
 Why was my issue closed without merging?
 ----------------------------------------
 A pull request is closed when it will not be merged into odoo. This will typically happens if the fix/issue:
