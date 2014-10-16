@@ -1,21 +1,22 @@
+### RD Accounting (ama, csn, jco, qdp)  (Tue, frigo)
 
-### RD Website (chm, fme, fva) (Tue, rue1)
+* Accouting refactoring
+* Localisations
+
+### RD Website (chm, fme, jfo, mdo, sig) (Tue, rue1)
 
 * Themes
 * Website editor
-* SEO
+* SEO 
 
-### RD Value Platform (odo, chs, dle, mat, jem) (Wed, lilo)
+### RD Value Platform (odo, chs, mat, jke, dle, sle, jle, dmo) (Wed, lilo)
 
 * Odoo cloud
+* packaging, distribution
 * saan-n migration
-* support@ / online@openerp.com technical tickets
+* support@ / online@openerp.com technical tickets (dle, sle, jle, dmo)
 * github pull requests
-
-### RD Marketing (jke, jle, nwi) (Thu, lilo)
-
-* odoo.com website
-* outband marketing, crawling
+* odoo.com website, lead management
 
 ### RD Framework (ged, rco, sle, xmo) (Thu, frigo)
 
@@ -25,12 +26,7 @@
 * mobile webclient
 * runbot
 
-### RD Accounting (ama, csn, jco, qdp)  (Fri, frigo)
-
-* Accouting refactoring
-* Localisations
-
-### RD Use Merge (apr, bst, lie, rim, tde, rim) (Fri, mansard)
+### RD Use Merge (apr, bst, lie, rim, tde) (Fri, mansard)
 
 * User onboarding
 * Functional gaps
