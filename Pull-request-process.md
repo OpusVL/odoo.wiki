@@ -1,10 +1,10 @@
 ## Policy
 
-
+Users assigned to an issue or a pull request are responsible of it. This does **not** mean that the bug report is valid and should be accepted but they should make sure it is either reviewed, merged, rejected or assigned to the adequate user (change responsible).
 
 ## Qualification
 
-mat, xmo
+Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-odoo).
 
 ## Review
 
