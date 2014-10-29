@@ -15,6 +15,7 @@ Welcome to the Odoo technical wiki
 
 ## Useful issue filters
 
+- [Issues assigned to my](https://github.com/issues/assigned)
 - [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
 - [Qualified: confirmed](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Aconfirmed)
 - [Qualified: wishlist](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Awishlist)
