@@ -6,6 +6,7 @@ Welcome to the Odoo technical wiki
 
 ## Useful pull request filters
 
+- [Pull requests assigned to me](https://github.com/pulls/assigned)
 - [External pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+is%3Aopen+sort%3Aupdated-desc)
     - [to process](https://github.com/odoo/odoo/pulls?q=is%3Apr+no%3Alabel+is%3Aopen+sort%3Aupdated-desc)
     - [blocked](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+label%3Ablocked+is%3Aopen+sort%3Aupdated-desc)
