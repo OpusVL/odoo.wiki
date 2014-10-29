@@ -1,7 +1,7 @@
 Welcome to the Odoo technical wiki
 
 * [[Contributing]]
-* [Technical Documentation](https://wwww.odoo.com/documentation/8.0/)
+* [Technical Documentation](https://www.odoo.com/documentation/8.0/)
 * [[GitHub Transition]] summary page.
 
 ## Useful pull request filters
