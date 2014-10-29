@@ -1,10 +1,12 @@
 ## Policy
 
-Users assigned to an issue or a pull request are responsible of it. This does **not** mean that the bug report is valid and should be accepted but they should make sure it is either reviewed, merged, rejected or assigned to the adequate user (change responsible).
+Users assigned to an issue or a pull request are responsible of it and should act on it reasonably quickly, ideally within the day.
+
+An issue or PR being assigned does **not** mean the issue is valid or that the PR is a good idea, only that the assigner thought the assignee would be the best judge for it. Action could be rejecting/closing, merging a PR, discussing/clarifying with the issue or PR's author, reassigning, ...
 
 ## Qualification
 
-Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-odoo).
+Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-odoo), although everyone should look at their notification and handle some triage.
 
 ## Review
 
