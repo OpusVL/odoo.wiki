@@ -8,7 +8,7 @@ Welcome to the Odoo technical wiki
 
 - [Pull requests assigned to me](https://github.com/pulls/assigned)
 - [External pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+is%3Aopen+sort%3Aupdated-desc)
-    - [to process](https://github.com/odoo/odoo/pulls?q=is%3Apr+no%3Alabel+is%3Aopen+sort%3Aupdated-desc)
+    - [to process](https://github.com/odoo/odoo/pulls?q=is%3Apr+no%3Alabel+is%3Aopen+sort%3Aupdated-desc+no%3Aassignee)
     - [blocked](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+label%3Ablocked+is%3Aopen+sort%3Aupdated-desc)
 - [Odoo Enterprise pull request](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3AOE+is%3Aopen+)
 - [Odoo Internal RD pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3ARDWIP+is%3Aopen+) 
@@ -16,7 +16,7 @@ Welcome to the Odoo technical wiki
 ## Useful issue filters
 
 - [Issues assigned to me](https://github.com/issues/assigned)
-- [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
+- [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel+no%3Aassignee)
 - [Qualified: confirmed](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Aconfirmed)
 - [Qualified: wishlist](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+label%3Awishlist)
 
@@ -25,4 +25,3 @@ Welcome to the Odoo technical wiki
 * [[Teams]]
 * [[Pull request process]]
 * [[Branches and Merges]]
-
