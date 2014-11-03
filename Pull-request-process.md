@@ -28,7 +28,7 @@ Merging with the green button will produce a merge commit that we usually want t
     	b=`git symbolic-ref -q --short HEAD` && \
     	r=`git config branch.$b.remote`; \
     	r=${r:-origin} && \
-        git fetch odoo pull/$p/head:pr-$p && \
+        git fetch $r pull/$p/head:pr-$p && \
         git fetch -f $r pull/$p/merge:PR_MERGE_HEAD && \
         git rebase --onto $b PR_MERGE_HEAD^ pr-$p && \
         git checkout $b && \
