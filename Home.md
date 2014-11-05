@@ -25,3 +25,4 @@ Welcome to the Odoo technical wiki
 * [[Teams]]
 * [[Pull request process]]
 * [[Branches and Merges]]
+* [[Network Map]]
