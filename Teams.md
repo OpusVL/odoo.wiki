@@ -1,7 +1,4 @@
-### RD Accounting (ama, csn, jco, qdp)  (Tue, frigo)
-
-* Accouting refactoring
-* Localisations
+## Odd Weeks
 
 ### RD Website (chm, fme, jfo, mdo, sig) (Tue, rue1)
 
@@ -26,9 +23,17 @@
 * mobile webclient
 * runbot
 
-### RD Use Merge (apr, bst, lie, rim, tde) (Fri, mansard)
+### RD Accounting (ama, csn, jco, qdp)  (Fri, frigo)
+
+* Accouting refactoring
+* Localisations
+
+## Even weeks
+
+### RD Use Merge (apr, bst, lie, rim, tde, jem) (Tue, Wed, Fri, mansard)
 
 * User onboarding
 * Functional gaps
 * Testing
 * PS Apps feedback
+
