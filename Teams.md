@@ -1,12 +1,12 @@
 ## Odd Weeks
 
-### RD Website (chm, fme, jfo, mdo, sig) (Tue, rue1)
+### RD Website (chm, mdo, sig) (Tue, rue1)
 
 * Themes
 * Website editor
 * SEO 
 
-### RD Value Platform (odo, chs, mat, jke, dle, sle, jle, dmo) (Wed, lilo)
+### RD Value Platform (odo, chs, mat, jle, dmo) (Wed, lilo)
 
 * Odoo cloud
 * packaging, distribution
@@ -15,13 +15,17 @@
 * github pull requests
 * odoo.com website, lead management
 
-### RD Framework (ged, rco, sle, xmo) (Thu, frigo)
+### RD Support (dle, mat, sle, jke)
 
+* Tickets
+* Pull tickets
+
+### RD Framework (ged, rco, sle, val, xmo) (Thu, frigo)
+
+* developer onboarding (documentation)
 * python/js framework
 * packaging
-* developer onboarding
 * mobile webclient
-* runbot
 
 ### RD Accounting (ama, csn, jco, qdp)  (Fri, frigo)
 
@@ -30,10 +34,10 @@
 
 ## Even weeks
 
-### RD Use Merge (apr, bst, lie, rim, tde, jem) (Tue, Wed, Fri, mansard)
+### RD Use Merge (bst, lie, rim, tde, jem, xxx, xxx, xxx) (Tue, Wed, Fri, mansard)
 
 * User onboarding
 * Functional gaps
 * Testing
-* PS Apps feedback
-
+* Apps feedback
+* New features
