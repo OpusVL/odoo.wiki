@@ -14,15 +14,44 @@ Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-o
 
 ## Review
 
-## Merge (optional)
+## Merge without a merge commit (optional)
 
-### alias to merge without using the green button
+Merging with the green button will produce a merge commit that we usually want to avoid (one fix = one commit). As the branch was not directly merged but the commit were rebased, the pull request needs to be manually closed.
 
-Merging with the green button will produce a merge commit that we usually want to avoid (one fix = one commit). To merge a pull request without needing to add the remote and fetch it locally, you can use the following alias (*tip: works also to merge in different branch than targeted one*).
+### With known remote
 
-**Steps**: To merge pull request #42 into version 8.0
+If the remote is present locally (e.g. odoo-dev), use the branch name linked to the pull request (e.g. 8.0-fix-issue-42). To squash all commits in one:
+
 ```
-$ git checkout 8.0 # local copy of 8.0 up to date
+$ git merge --squash odoo-dev/8.0-fix-issue-42
+$ git commit -m "[FIX] ... Fixes #42"
+```
+
+or to just put the commits on top of current 8.0:
+
+```
+$ git merge odoo-dev/8.0-fix-issue-42 # creates a commit merge, can be ignored
+$ git rebase odoo/8.0 # remove commit merge
+```
+
+### With unknown remote
+
+For pull requests from the community or unknown branch. Example to merge pull request #42 into local branch 8.0 using rebase -i. (*tip: works also to merge in different branch than targeted one*).
+
+```
+$ git fetch odoo pull/42/head:pr-42 # creates local branch called pr-42 and PR_MERGE_HEAD
+$ git fetch -f odoo pull/42/merge:PR_MERGE_HEAD
+$ git rebase --onto 8.0 PR_MERGE_HEAD^ pr-42
+$ git checkout 8.0
+$ git merge --ff-only pr-42
+$ git branch -D PR_MERGE_HEAD # delete local branches
+$ git branch -D pr-42
+$ git rebase -i odoo/8.0 # to squash or reword some commits
+```
+### alias
+
+To automate previous steps in one command, use the alias `merge-pr` (see code below):
+```
 $ git merge-pr 42
 remote: Counting objects: 5, done.
 remote: Compressing objects: 100% (5/5), done.
@@ -49,33 +78,9 @@ Deleted branch pr-42 (was c590825).
 Successfully rebased and updated refs/heads/8.0.
 ```
 
-The command `merge-pr` (see code below) will take the commits of the given pull request, rebase it on the current branch and open `rebase -i`. e.g. you will end up with a prompt like:
-
-```
-pick 0197c9d First commit with useful message
-pick bf4dcba Second commit, missed typo
-
-# Rebase 1acf76b..bf4dcba onto 1acf76b
-#
-# Commands:
-#  p, pick = use commit
-#  r, reword = use commit, but edit the commit message
-#  e, edit = use commit, but stop for amending
-#  s, squash = use commit, but meld into previous commit
-#  f, fixup = like "squash", but discard this commit's log message
-#  x, exec = run command (the rest of the line) using shell
-#
-...
-```
-
-To merge second commit into the first one, replace the `pick` on the second line by `f` or `fixup`. When closing the window, it will be integrated into the first one.
-If you want to modify the commit message of the first commit, use the `r` or `reword` command (that is usually incomplete).
-
-Once everything is correct, you will end up with only valid commits that you can push.
+The command `merge-pr` will take the commits of the given pull request, rebase it on the current branch and open `rebase -i`. Once everything is correct, you will end up with only valid commits that you can push.
 
 ```$ git push odoo 8.0```
-
-As the branch was not directly merged but the commit were rebased, the pull request needs to be manually closed.
 
 **Configuration**: Add in file `.git/config`
 ```
@@ -96,5 +101,3 @@ As the branch was not directly merged but the commit were rebased, the pull requ
         git diff --stat $b..$r/$b && echo && \
         git rebase -i $r/$b;}; f"
 ```
-
-Eventually replace last line by `git commit --amend;` to only modify last commit message.
