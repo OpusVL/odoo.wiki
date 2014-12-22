@@ -15,71 +15,48 @@ Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-o
 ## Review
 
 Github automatically generate refs for pull requests. PR 1234, 
-
+```
 odoo/pull/<PR-number>/head
 odoo/pull/<PR-number>/merge test merge commit if no conflict
+```
+if you dont want to set refs (`git config --add remote.odoo.fetch "+refs/pull/*:refs/remotes/odoo/pull/*"`), then you need to fetch the upstream remote.
 
-if you dont want to set refs, then you need to fectch the upstream remote.
-
-## Merge into one commmit (squash)
-
- git merge --squash odoo/pull/<PR-number>/head
- ... (git amend)
-
-## Merge into one multiple commmits on mainline (rebase)
-
- git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
- git rebase master
- ... (git amend)
- git checkout master
- git merge --ff-only
-
-## Merge into one multiple commmits on a feature branch (rebase and merge commit)
-
- git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
- git rebase master
- ... (git amend)
- git checkout master
- git merge --no-ff
-
-
-## Merge without a merge commit (optional)
-
-Merging with the green button will produce a merge commit that we usually want to avoid (one fix = one commit). As the branch was not directly merged but the commit were rebased, the pull request needs to be manually closed.
-
-### With known remote
-
-If the remote is present locally (e.g. odoo-dev), use the branch name linked to the pull request (e.g. 8.0-fix-issue-42). To squash all commits in one:
+### Merge into one commit (squash)
+Wants to keep only one commit from the diff and don't keep about authoring (or use `--author`)
 
 ```
-$ git merge --squash odoo-dev/8.0-fix-issue-42
-$ git commit -m "[FIX] ... Fixes #42"
+git merge --squash odoo/pull/<PR-number>/head
+... (git amend)
+git commit -m "..."
 ```
 
-or to just put the commits on top of current 8.0:
+### Merge into multiple commits on mainline (rebase)
+Several independent meaningful commits.
 
 ```
-$ git merge odoo-dev/8.0-fix-issue-42 # creates a commit merge, can be ignored
-$ git rebase odoo/8.0 # remove commit merge
+git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
+git rebase master
+... (git amend)
+git checkout master
+git merge --ff-only pr-<PR-number>
+git branch -d  pr-<PR-number>
 ```
 
-### With unknown remote
-
-For pull requests from the community or unknown branch. Example to merge pull request #42 into local branch 8.0 using rebase -i. (*tip: works also to merge in different branch than targeted one*).
+## Merge into one multiple commits on a feature branch (rebase and merge commit)
+For new feature with meaningful and linked commits.
 
 ```
-$ git fetch odoo pull/42/head:pr-42 # creates local branch called pr-42 and PR_MERGE_HEAD
-$ git fetch -f odoo pull/42/merge:PR_MERGE_HEAD
-$ git rebase --onto 8.0 PR_MERGE_HEAD^ pr-42
-$ git checkout 8.0
-$ git merge --ff-only pr-42
-$ git branch -D PR_MERGE_HEAD # delete local branches
-$ git branch -D pr-42
-$ git rebase -i odoo/8.0 # to squash or reword some commits
+git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
+git rebase master
+... (git amend)
+git checkout master
+git merge --no-ff pr-<PR-number>
+git branch -d  pr-<PR-number>
 ```
-### alias
 
-To automate previous steps in one command, use the alias `merge-pr` (see code below):
+### Alias
+
+To automate the merge and rebase (no merge commit) in one command, use the alias `merge-pr` (see code below):
 ```
 $ git merge-pr 42
 remote: Counting objects: 5, done.
@@ -108,8 +85,6 @@ Successfully rebased and updated refs/heads/8.0.
 ```
 
 The command `merge-pr` will take the commits of the given pull request, rebase it on the current branch and open `rebase -i`. Once everything is correct, you will end up with only valid commits that you can push.
-
-```$ git push odoo 8.0```
 
 **Configuration**: Add in file `.git/config`
 ```
