@@ -14,6 +14,35 @@ Issues and pull requests will usually be qualified by mat (mart-e) or xmo (xmo-o
 
 ## Review
 
+Github automatically generate refs for pull requests. PR 1234, 
+
+odoo/pull/<PR-number>/head
+odoo/pull/<PR-number>/merge test merge commit if no conflict
+
+if you dont want to set refs, then you need to fectch the upstream remote.
+
+## Merge into one commmit (squash)
+
+ git merge --squash odoo/pull/<PR-number>/head
+ ... (git amend)
+
+## Merge into one multiple commmits on mainline (rebase)
+
+ git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
+ git rebase master
+ ... (git amend)
+ git checkout master
+ git merge --ff-only
+
+## Merge into one multiple commmits on a feature branch (rebase and merge commit)
+
+ git checkout -b pr-<PR-number> odoo/pull/<PR-number>/head
+ git rebase master
+ ... (git amend)
+ git checkout master
+ git merge --no-ff
+
+
 ## Merge without a merge commit (optional)
 
 Merging with the green button will produce a merge commit that we usually want to avoid (one fix = one commit). As the branch was not directly merged but the commit were rebased, the pull request needs to be manually closed.
