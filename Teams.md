@@ -1,4 +1,4 @@
-## Odd Weeks
+## Even Weeks
 
 ### RD Website (chm, mdo, sig) (Tue, rue1)
 
@@ -32,7 +32,7 @@
 * Accouting refactoring
 * Localisations
 
-## Even weeks
+## Odd weeks
 
 ### RD Use Merge (bst, lie, rim, tde, jem, xxx, xxx, xxx) (Tue, Wed, Fri, mansard)
 
