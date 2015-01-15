@@ -7,16 +7,16 @@ Please click on each topic to see more details.
 |  Topic                | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
 | [Source Code](#source-code)           |  <pre>Done</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk from 900MB to 400MB. <br/> 7.0 on LP might receive GitHub replays for a limited time. |
-| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
+| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v9 |
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
-| [Nightly](#nightly)            | <pre>In Progress</pre>      | Install packages for 8.0 built from GitHub source are available at [Nightly](http://nightly.odoo.com) (Debian/RPM/Source/Windows). 7.0 coming soon| 
+| [Nightly](#nightly)            | <pre>Done</pre>      | Install packages for all versions now built from GitHub source, see [Nightly](http://nightly.odoo.com) (Debian/RPM/Source/Windows). | 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
 | [Merge Proposals](#merge-proposals)           |  <pre>Done</pre>     | LP MPs stay on LP. New ones = Pull Requests on GitHub.          |
-| [Translations](#translations)          |  <pre>In Progress</pre>         | Translators [actively working](#translations) on v8 on LP until release. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
-| [Apps](#apps)            | <pre>In Progress</pre>      | The Apps platform will soon be updated to add support for GitHub repositories (while preserving bzr compatibility). | 
+| [Translations](#translations)          |  <pre>In Progress</pre>         | Translators [actively working](#translations) for Odoo 8 on LP. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
+| [Apps](#apps)            | <pre>Done</pre>      | The Apps platform has been updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
-| [Mailing Lists](#mailing-lists)         | <pre>In Beta</pre>      | To be migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists |
-| [Tech/Comm Doc](#technical--community-documentation)             | <pre>In Progress</pre>      | Will move to [Odoo wiki](https://github.com/odoo/odoo/wiki) or .rst/.md files on GitHub. Tech memento as well.   |
+| [Mailing Lists](#mailing-lists)         | <pre>Done</pre>      | Migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists. LP lists still open temporarily |
+| [Tech/Comm Doc](#technical--community-documentation)             | <pre>In Progress</pre>      | Technical documentation [available](https://www.odoo.com/documentation/8.0/). Community doc should move to [Odoo wiki](https://github.com/odoo/odoo/wiki) |
 | [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | Will be updated for v8 and posted in the form of editable FAQ entries (cookbook style) on [Help](http://help.odoo.com) | 
 
 > Note 1: This list will be updated as we progress, some plans will still change.
@@ -95,9 +95,7 @@ The source code for the new runbot is available [here](https://github.com/odoo/o
 The [old Runbot](http://runbot.openerp.com) (v7) is still available for all Launchpad-based branches.
 
 # Nightly
-[Nightly builds](http://nightly.odoo.com) and official installers for 8.0 have been updated to build against the latest version from the GitHub repository (using the [build scripts](https://github.com/odoo/odoo/tree/master/setup) from the main repository). The Windows, Debian, RPM and source formats are available.
-
-The other installers (for 7.0) will be updated soon, they are currently still built from Launchpad source.
+[Nightly builds](http://nightly.odoo.com) and official installers for all versions have been updated to build against the latest version from the GitHub repository (using the [build scripts](https://github.com/odoo/odoo/tree/master/setup) from the main repository). The Windows, Debian, RPM and source formats are available, as well as Docker images.
 
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep separate namespaces.
@@ -124,7 +122,7 @@ New contributions should come in the form of GitHub pull requests, which will au
 # Translations
 Launchpad's translation infrastructure is quite unique, and we have many translations teams working on a complex translation workflow. The v8 release is too soon to allow setting up a new translation process on top of GitHub, especially as there is nothing built-in.
 
-Translators can continue to work on Launchpad for the v8 branches, in the 3 legacy projects:
+Translators can continue to work on Launchpad for Odoo 8 branches, in the 3 legacy projects:
  - Addons 8.0 https://translations.launchpad.net/openobject-addons/8.0/+translations
  - Server 8.0 https://translations.launchpad.net/openobject-server/8.0/+translations
  - Web 8.0 https://translations.launchpad.net/openerp-web/8.0/+translations
@@ -136,19 +134,23 @@ Synchronization is done both ways:
 After the release of v8 we will set up a new translation process, probably built on top of [Transifex](https://www.transifex.com/) or a similar service.
 
 # Apps
-The [Odoo Apps](https://www.odoo.com/apps) library (formerly OpenERP Apps) will evolve soon and add support for git branches in addition to existing bzr branches.
+The [Odoo Apps](https://www.odoo.com/apps) library (formerly OpenERP Apps) has been updated to support git branches in addition to existing bzr branches.
 
 # Help / FAQ
 The former OpenERP Help contents has already been migrated to the new [Odoo Help](https://help.odoo.com) platform, based on the [``website_forum``](https://www.odoo.com/page/community-builder) Odoo App. Everything has been preserved as much as possible (questions, answers, comments, profiles, karmas, badges, etc.)
 
 # Mailing Lists
-As GitHub has no mailing-lists, we will gradually phase out the Launchpad lists and move them to Odoo discussion groups on [odoo.com](https://www.odoo.com/page/odoo-community) (implemented by the ``website_mail_group`` Odoo module). This will be announced in each mailing-list before shutting them down.
+As GitHub has no mailing-lists, we are gradually phasing out the Launchpad lists and moving them to Odoo discussion groups on [odoo.com](https://www.odoo.com/page/odoo-community) (implemented by the ``website_mail_group`` Odoo module). Launchpad mailing-list are still available temporarily.
 Mailing list archives will stay available for the foreseeable future (on LP itself and on [nabble](http://openerp-community.2306076.n4.nabble.com/), for instance).
 
 # Technical + Community Documentation
-The technical/developer documentation and the community book will be moved to the [Odoo wiki](https://github.com/odoo/odoo/wiki) or .rst/.md files in the odoo repo, to make collaborative editing easier. They are likely to remain in English only.
+The technical/developer documentation has been moved to the [official source tree](https://github.com/odoo/odoo/tree/8.0/doc) in RST format, and can be edited by anyone through GitHub's Pull Request system. It is published automatically on the [Odoo.com website](https://www.odoo.com/documentation/8.0/).
+The [technical memento](https://www.odoo.com/files/memento/OpenERP_Technical_Memento_latest.pdf) is being updated for v8 as well and should be available in this form soon too.
 
-The [technical memento](https://www.odoo.com/files/memento/OpenERP_Technical_Memento_latest.pdf) is being updated for v8 as well and will be available in this form soon too.
+The community book will likely be moved to the [Odoo wiki](https://github.com/odoo/odoo/wiki)
+
+Both are likely to remain in English only.
+
 
 # Functional Documentation
 The functional documentation for v8 is being rewritten/updated and will be published in the form of cookbook recipes on the new [Odoo Help](https://help.odoo.com) platform, as FAQ entries. Selected FAQ entries will be structured with a Table of Contents, and will be editable by everyone according to their karma.
