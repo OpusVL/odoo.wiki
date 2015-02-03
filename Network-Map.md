@@ -16,11 +16,13 @@
 </pre>
 
 ## bru 10.20.0.0/16
+<pre>
 10.20.0.1 -> 10.10.0.254 server, router
     10.10.0.10 panasonic pbx
     10.10.0.11 panasonic pbx2
 10.20.10.0 -> 10.10.20.0 dhcp 2550
 10.20.25.0 -> 10.10.26.0 phones ext 520 mapped to 10.10.25.20
+</pre>
 
 ## lux 10.30.0.0/16
 
