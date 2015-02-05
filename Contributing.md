@@ -41,7 +41,7 @@ Making Pull Requests
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
 4. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
-5. No conflicts - rebase off the target branch just before submitting
+5. No conflicts! Rebase off the target branch just before submitting
 6. After Runbot verifies your PR, fix anything that breaks the tests
 
 
