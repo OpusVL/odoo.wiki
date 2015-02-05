@@ -40,9 +40,10 @@ Making Pull Requests
 1. Make sure you target the right branch (see [below](#against-which-version-should-i-submit-a-patch))
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
-4. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
-5. No conflicts! Rebase off the target branch just before submitting
-6. After Runbot verifies your PR, fix anything that breaks the tests
+4. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
+5. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
+6. No conflicts! Rebase off the target branch just before submitting
+7. After Runbot verifies your PR, fix anything that breaks the tests
 
 
 Against which version should I submit a patch?
