@@ -37,7 +37,7 @@ For web or rendering issues, do not forget to specify the operating system and b
 
 Making Pull Requests
 --------------------
-1. Make sure you target the right branch (see [below](#against-which-version-should-i-submit-a-patch))
+1. Make sure you target [the right branch](#against-which-version-should-i-submit-a-patch)
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
 4. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
