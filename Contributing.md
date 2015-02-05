@@ -1,10 +1,11 @@
 Reporting Issues
 ----------------
 1. Make sure you've actually read the error message if there is one, it may really help
-2. [Search](https://github.com/odoo/odoo/issues) for similar issues before reporting anything
-3. If unsure if it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
-4. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
-5. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request or an Odoo Enterprise support ticket
+2. Double-check that the issue still occurs with the latest version of Odoo (you can easily test this on [Runbot](http://runbot.odoo.com))
+3. [Search](https://github.com/odoo/odoo/issues) for similar issues before reporting anything
+4. If unsure if it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
+5. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
+6. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request or an Odoo Enterprise support ticket
 
 If later on you create a pull request solving an opened issue, do not forget to reference it in your pull request (e.g.: "This patch fixes issue #42").
 
@@ -34,10 +35,20 @@ Expected behavior:
 
 For web or rendering issues, do not forget to specify the operating system and browser you are using.
 
+Making Pull Requests
+--------------------
+1. Make sure you target the right branch (see [below](#against-which-version-should-i-submit-a-patch))
+2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
+3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
+4. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
+5. No conflicts - rebase off the target branch just before submitting
+6. After Runbot verifies your PR, fix anything that breaks the tests
+
+
 Against which version should I submit a patch?
 ----------------------------------------------
 
-Fixes made in supported versions (currently **7.0**, **8.0**  + the last **saas-x** branch) will be forward ported to upper versions periodically. No need to create a pull request for master if there is one for 8.0, for example.
+Fixes made in supported versions (currently **7.0**, **8.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. No need to create a pull request for master if there is one for 8.0, for example.
 
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
@@ -46,7 +57,7 @@ Fixes made in supported versions (currently **7.0**, **8.0**  + the last **saas-
   * changes requiring an update of the database (e.g. new fields) 
   * new features
 * **`odoo/X.0`** (last stable version, currently **8.0**) for:
-  * correction of bugs that do not violate the stable guidelines (see [below](#what-does-stable-mean))
+  * bug fixes that do not violate the stable guidelines (see [below](#what-does-stable-mean))
 
 
 What does "Stable" mean?
