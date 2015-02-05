@@ -3,7 +3,7 @@ Reporting Issues
 1. Make sure you've actually read the error message if there is one, it may really help
 2. Double-check that the issue still occurs with the latest version of Odoo (you can easily test this on [Runbot](http://runbot.odoo.com))
 3. [Search](https://github.com/odoo/odoo/issues) for similar issues before reporting anything
-4. If unsure if it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
+4. If you're not sure it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
 5. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
 6. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request or an Odoo Enterprise support ticket
 
