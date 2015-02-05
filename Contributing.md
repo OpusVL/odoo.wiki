@@ -41,9 +41,10 @@ Making Pull Requests
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
 4. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
-5. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
-6. No conflicts! Rebase off the target branch just before submitting
-7. After Runbot verifies your PR, fix anything that breaks the tests
+5. Do not use Pull Requests to update translations, this is done using an external system (See our [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details) 
+6. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
+7. No conflicts! Rebase off the target branch just before submitting
+8. After Runbot verifies your PR, fix anything that breaks the tests
 
 
 Against which version should I submit a patch?
@@ -58,7 +59,7 @@ Fixes made in supported versions (currently **7.0**, **8.0**  + the last **saas-
   * changes requiring an update of the database (e.g. new fields) 
   * new features
 * **`odoo/X.0`** (last stable version, currently **8.0**) for:
-  * bug fixes that do not violate the stable guidelines (see [below](#what-does-stable-mean))
+  * bug fixes that do not violate the [stable guidelines](#what-does-stable-mean)
 
 
 What does "Stable" mean?
@@ -76,10 +77,10 @@ Changes in stable series must respect these guidelines:
 * Non-stored function fields may be added if it is really necessary.
 XML files (views, menus, default data, etc.) should only be changed if inevitable. When changed, the change must not be mandatory, i.e. the Python code must not depend on the change.
 * It is fine if a bugfix requires an explicit update, as long as it is safe for users who are not aware of it and do not perform the update.
-* A bugfix must not require updating the source code of 2 different modules at the same time, (or server and addons at the same time). As of v7 the embedded 1-click update system may selectively update modules (including base) without re-downloading the source of all modules.
+* A bugfix must not require updating the source code of 2 different modules at the same time, (or server and addons at the same time). For Odoo 7.0 the embedded 1-click update system may selectively update modules (including base) without re-downloading the source of all modules.
 * Critical security fixes must not depend on an explicit module update to take effect, they must work with a simple pull + restart
 
-How can I translate odoo in my language?
+How can I translate Odoo in my language?
 ----------------------------------------
 The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations.
 
