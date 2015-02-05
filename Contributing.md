@@ -1,9 +1,12 @@
 Reporting Issues
 ----------------
+1. Make sure you've actually read the error message if there is one, it may really help
+2. [Search](https://github.com/odoo/odoo/issues) for similar issues before reporting anything
+3. If unsure if it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
+4. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
+5. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request or an Odoo Enterprise support ticket
 
-If possible, always attach a pull request when creating an issue (GitHub will automatically create an issue when submitting the changes). The issues not linked to a pull request or an internal request on odoo.com will be handled with a lower priority.
-
-If later on you create a pull request solving an opened issue, do not forget to reference to it in your pull request (e.g.: "This patch fixes issue #42").
+If later on you create a pull request solving an opened issue, do not forget to reference it in your pull request (e.g.: "This patch fixes issue #42").
 
 When reporting an issue or creating a pull request, use the following structure:
 
@@ -12,7 +15,7 @@ When reporting an issue or creating a pull request, use the following structure:
 
 Impacted versions:
  
- - 7.0 and above
+ - 8.0
  
 Steps to reproduce:
  
@@ -66,7 +69,7 @@ XML files (views, menus, default data, etc.) should only be changed if inevitabl
 
 How can I translate odoo in my language?
 ----------------------------------------
-The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations of odoo.
+The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations.
 
 The translations are currently still handled on Launchpad. See [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details.
 
@@ -74,17 +77,17 @@ Why was my issue closed without merging?
 ----------------------------------------
 A pull request is closed when it will not be merged into odoo. This will typically happens if the fix/issue:
 
-* is not relevant to odoo development (label *invalid*)
+* is not relevant to Odoo development (label *invalid*)
 * is not considered as a bug or we have no plan to change the current behavior (label *wontfix*)
 * is a duplicate of another opened issue (label *duplicate*)
 * the pull request should be resubmitted against another version
 
-What is this odoo-dev repository? Should I use it?
+What is this Odoo-dev repository? Should I use it?
 --------------------------------------------------
 
 The `odoo-dev/odoo` repository is an internal repository used by the R&D of Odoo to keep the main repository clean. If you are coming from Launchpad, this is the equivalent of the `~openerp-dev` repository.
 
-When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 7.0-my-branch odoo/7.0`).
+When forking Odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 8.0-my-branch odoo/8.0`).
 
 
 Meaning of labels
@@ -93,6 +96,6 @@ Meaning of labels
 - **blocked**: a fix or information from the author of the request is required before merging
 - **confirmed**: issue was validated by qualification team
 - **need review**: a second level of review is required
-- **wishlist**: new feature, to discuss if will be integrated
-- **RDWIP**: Internal pull request, work in progress (by odoo SA RD team)
-- **OE**: pull request created to solve an odoo enterprise ticket
+- **wishlist**: new feature, to discuss whether it will be integrated
+- **RDWIP**: Internal pull request, work in progress (by Odoo R&D team)
+- **OE**: pull request created to solve an Odoo enterprise ticket
