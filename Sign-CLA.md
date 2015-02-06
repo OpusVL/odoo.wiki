@@ -2,7 +2,7 @@
 
 In order for your contribution to Odoo to be accepted, you have to sign the Odoo Contributor License Agreement (CLA). The rationale for requiring this is explained in the [dedicated section](#Rationale).
 
-If you ended on this page because your Pull Request failed the CLA check, all you have to do is follow these steps:
+If you ended on this page because your Pull Request failed the CLA check, or if you're simply planning to make a Pull Request, all you have to do is follow these steps:
 
 1. Read the [current version](https://www.odoo.com/page/cla-individual) of the CLA.
 2. Make an account on [GitHub](https://github.com) if you don't have one yet.
