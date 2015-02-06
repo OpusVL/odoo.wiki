@@ -5,8 +5,8 @@ In order for your contribution to Odoo to be accepted, you have to sign the Odoo
 If you ended on this page because your Pull Request failed the CLA check, or if you're simply planning to make a Pull Request, all you have to do is follow these steps:
 
 1. Read the [current version](https://www.odoo.com/page/cla-individual) of the CLA.
-2. Make an account on [GitHub](https://github.com) if you don't have one yet.
-3. File a pull request on the [odoo/odoo](/odoo/odoo) project as outlined [below](#sign-the-CLA-with-a-pull-request). If you have already made a pull request, you can simply amend it to include the required CLA signature as outlined below.
+2. Create an account on [GitHub](https://github.com) if you don't have one yet.
+3. Make a pull request on the [odoo/odoo](/odoo/odoo) project as outlined [below](#sign-the-CLA-with-a-pull-request). If you have already made a pull request, you can simply amend it to include the required CLA signature as outlined below.
 4. Wait for an Odoo R&D Team member to verify and accept your Pull Request. You can start making other pull requests, but we won't be able to merge them until your CLA signature is merged.
 
 We really prefer to receive CLA signatures this way, but if you really can't make it you can also [submit the signature via email](#sign-by-email).
