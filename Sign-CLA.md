@@ -22,9 +22,12 @@ We really prefer to receive CLA signatures this way, but if you really can't mak
 ```
 <country>, <date>
 
-I hereby agree to the terms of the Odoo Contributors License Agreement v1.0.
+I hereby agree to the terms of the Odoo
+Contributors License Agreement v1.0.
 
-I declare that I am authorized and able to make this agreement and sign this declaration.
+I declare that I am authorized and able
+to make this agreement and sign this
+declaration.
 
 Signed,
 
