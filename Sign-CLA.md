@@ -16,7 +16,7 @@ We really prefer to receive CLA signatures this way, but if you really can't mak
 # Sign the CLA with a pull request
 1. If not done yet, read [GitHub's guide](https://help.github.com/articles/using-pull-requests) explaining how to make pull requests
 2. Make a new pull request (or amend an existing one), adding a new file under the [`doc/contributors/individual`](https://github.com/odoo/odoo/tree/8.0/doc/contributors/individual/) directory.
-3. Name the file `<github-login>.md`. If your GitHub login was `odony`, the file would be `doc/contributors/odony.md`
+3. Name the file `<github-login>.md`. If your GitHub login was `odony`, the file would be `doc/contributors/individual/odony.md`
 4. Put the following in the file:
 
 ```
