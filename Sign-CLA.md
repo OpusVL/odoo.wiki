@@ -15,7 +15,7 @@ We really prefer to receive CLA signatures this way, but if you really can't mak
 
 # Sign the CLA with a pull request
 1. If not done yet, read [GitHub's guide](https://help.github.com/articles/using-pull-requests) explaining how to make pull requests
-2. Make a new pull request (or amend an existing one), adding a new file under the `doc/contributors` directory. Your pull request should target Odoo 8.0 or a later branch.
+2. Make a new pull request (or amend an existing one), adding a new file under the [`doc/contributors`](https://github.com/odoo/odoo/tree/8.0/doc/contibutors) directory.
 3. Name the file `<github-login>.md`. If your GitHub login was `odony`, the file would be `doc/contributors/odony.md`
 4. Put the following in the file:
 
@@ -23,7 +23,7 @@ We really prefer to receive CLA signatures this way, but if you really can't mak
 <country>, <date>
 
 I hereby agree to the terms of the Odoo
-Contributors License Agreement v1.0.
+Individual Contributor License Agreement v1.0.
 
 I declare that I am authorized and able
 to make this agreement and sign this
