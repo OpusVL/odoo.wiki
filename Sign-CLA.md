@@ -47,7 +47,7 @@ Replace the following placeholders:
 
 # Sign by Email
 
-I you really cannot submit the electronic signature of the CLA using a [pull request](#sign-the-CLA-with-a-pull-request), you could alternatively print the CLA, complete it, sign it, scan it and send it by email to `cla-submission` `at` `odoo.com`.
+I you really cannot submit the electronic signature of the CLA using a [pull request](#sign-the-CLA-with-a-pull-request), you could alternatively [print the CLA](https://www.odoo.com/files/legal/Odoo-CCLA-v1.0.pdf), complete it, sign it, scan it and send it by email to `cla-submission` `at` `odoo.com`.
 In that case someone from the Odoo team will make the pull request on your behalf.
 
 ***
