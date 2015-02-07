@@ -1,0 +1,1 @@
+Please check https://github.com/odoo/odoo/blob/8.0/doc/cla/sign-cla.md
