@@ -45,6 +45,7 @@ Making Pull Requests
 6. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
 7. No conflicts! Rebase off the target branch just before submitting
 8. After Runbot verifies your PR, fix anything that breaks the tests
+9. Make sure you have signed the cla. https://github.com/odoo/odoo/blob/8.0/doc/cla/sign-cla.md
 
 
 Against which version should I submit a patch?
