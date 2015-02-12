@@ -1,7 +1,7 @@
 Reporting Issues
 ----------------
 1. Make sure you've actually read the error message if there is one, it may really help
-2. No need to create an issue if you're making a PR to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
+2. No need to create an issue if you're [making a PR](#making-pull-requests) to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
 2. Double-check that the issue still occurs with the latest version of Odoo (you can easily test this on [Runbot](http://runbot.odoo.com))
 3. [Search](https://github.com/odoo/odoo/issues) for similar issues before reporting anything
 4. If you're not sure it's a bug, search in [Odoo Help](https://www.odoo.com/forum/1) or ask a question there to find out
@@ -10,7 +10,7 @@ Reporting Issues
 
 If later on you create a pull request solving an opened issue, do not forget to reference it in your pull request (e.g.: "This patch fixes issue #42").
 
-When reporting an issue or creating a pull request, use the following structure:
+When reporting an issue or creating a pull request, please **use the following template**:
 
 ```
 **Quantity field is ignored in a sale order**
