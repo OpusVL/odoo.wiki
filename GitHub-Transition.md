@@ -120,9 +120,9 @@ New contributions should come in the form of GitHub pull requests, which will au
 
 
 # Translations
-Launchpad's translation infrastructure is quite unique, and we have many translations teams working on a complex translation workflow. The v8 release is too soon to allow setting up a new translation process on top of GitHub, especially as there is nothing built-in.
+Launchpad's translation infrastructure is quite unique, and we have many translations teams working on a complex translation workflow. GitHub has no built-in support for translations, so setting up an automated GitHub-based workflow will take some time.
 
-Translators can continue to work on Launchpad for Odoo 8 branches, in the 3 legacy projects:
+Translators can continue to work on Launchpad for Odoo 8 branches in the mean time, in the 3 legacy projects:
  - Addons 8.0 https://translations.launchpad.net/openobject-addons/8.0/+translations
  - Server 8.0 https://translations.launchpad.net/openobject-server/8.0/+translations
  - Web 8.0 https://translations.launchpad.net/openerp-web/8.0/+translations
@@ -131,7 +131,7 @@ Synchronization is done both ways:
  - When significant changes have occurred in the source code, new POT files are exported in GitHub and then copied to the corresponding LP branches
  - Every day Launchpad exports new translations into the translation branches (bazaar). Those are copied over to the corresponding GitHub branches every few weeks, and more regularly when a release date is close.
 
-After the release of v8 we will set up a new translation process, probably built on top of [Transifex](https://www.transifex.com/) or a similar service.
+We are preparing a new translation process more tightly integrated with GitHub, and probably built on top of [Transifex](https://www.transifex.com/).
 
 # Apps
 The [Odoo Apps](https://www.odoo.com/apps) library (formerly OpenERP Apps) has been updated to support git branches in addition to existing bzr branches.
