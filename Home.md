@@ -22,6 +22,7 @@ Welcome to the Odoo technical wiki
 
 ## Odoo employees topics
 
+* [[RDProcess]]
 * [[Teams]]
 * [[Pull request process]]
 * [[Branches and Merges]]
