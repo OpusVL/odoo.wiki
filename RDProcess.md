@@ -12,7 +12,7 @@
  
 * Stars : priority tasks have a star. It means that it has to be in the next SaaS
 
-![Use Merge Kanban Process](https://docs.google.com/a/openerp.com/file/d/0BxqHe5rtIxY0NjRoaEJQSnhzeG8/edit?usp=drivesdk)
+![Use Merge Kanban Process](https://lh5.googleusercontent.com/eX5ahSqyFM3AAQpj9Wx7Hs_LuzkKKeTSgng6W6U6eYSn5ha7perbkaJh1qSv-Z-k0nJGuVR21q8=w1893-h823)
 
 ### RD Backlog
 
