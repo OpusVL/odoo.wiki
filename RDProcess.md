@@ -1,4 +1,4 @@
-# 1. Who to reach when you face an issue/question,... ?
+# 1. Who to reach when you face an issue, have a question... ?
 
 * Head of RD = AL
 * Usability / functional = APR, BST, YTI, LLE
@@ -6,11 +6,13 @@
 
 # 2. Process 
 
-We are in a pull mode, not push, when a task is done in a column, use the kanban state
-green= ready to go
-red bullets = blocked (question) or back to dev (testing)
+* We are in a pull mode, not push, when a task is done in a column, use the kanban state :     
+ -  green= ready to go        
+ -  red bullets = blocked (question) or back to dev (testing)     
+ 
+* Stars : priority tasks have a star. It means that it has to be in the next SaaS
 
-Stars : priority tasks have a star. It means that it has to be in the next SaaS
+![Use Merge Kanban Process](https://docs.google.com/a/openerp.com/file/d/0BxqHe5rtIxY0NjRoaEJQSnhzeG8/edit?usp=drivesdk)
 
 ### RD Backlog
 
@@ -115,15 +117,15 @@ When testing : date + comments in bullet points
 # 4. Usability Guidelines
 
 * For each screen that is designed, think about the general flow
-- Functionals know better the general flows, don't hesitate to ask questions
-- How would you rate the user experience ? Why ?
-- Help the dev during the whole process
+ - Functionals know better the general flows, don't hesitate to ask questions
+ - How would you rate the user experience ? Why ?
+ - Help the dev during the whole process
 
 * Ask yourself : 
-- What is the purpose of the task ?
-- At first, don't think about technical limitation
-- Would a non-educated person be able to use what you are developing ?
-- Is this button/field necessary ?
+ - What is the purpose of the task ?
+ - At first, don't think about technical limitation
+ - Would a non-educated person be able to use what you are developing ?
+ - Is this button/field necessary ?
 
 * Think of all possible cases (multi companies, only one module installed or many...)
 
@@ -152,26 +154,24 @@ Available from Settings/Configuration/Apps, the option is a feature linked to a 
 * Describe it by a sentence “Use pricelists to adapt your price per customers”. Capital letter then minus
 * Full description in a tootltip
 * Does it need a configuration ? (e.g. Google Sync)
-        *For wizard, add the field inline (purchase max validation)
-        *For external apps (google), add clear procedure + links in the wizard
+ - For wizard, add the field inline (purchase max validation)
+ - For external apps (google), add clear procedure + links in the wizard
 
 ### Installation/onboarding
+
 The Application must be directly usable, and easy to use. Guide the user a maximum to help him through first clicks to achieve a business flow.
 
 * Jump to the right menu
-Exception : if the option call a wizard (avoid it when possible)
-The user must directly be in the context where he will work everyday
-Use a menu tip to explain the user what to do
-Guide the user by highlighting buttons (next step = red button)
+ - Exception : if the option call a wizard (avoid it when possible)
+ - The user must directly be in the context where he will work everyday
+ - Use a menu tip to explain the user what to do
+ - Guide the user by highlighting buttons (next step = red button)
 
 * List/kanban or form ? Generally, the user jumps to a list or a kanban 
-Use a gallery for context (project, sales team, …)
-Use a kanban if a business process is used for this feature (e.g. opportunities)
-show columns in background
-let the quick create available 
-Use a list in other case
-Use exceptionally a form if the everyday use is a one click need (e.g, order a lunch)
-the user has to click in one button and then it is done neither more nor less
+ - Use a gallery for context (project, sales team, …)
+ - Use a kanban if a business process is used for this feature (e.g. opportunities) : show columns in background / let the quick create available 
+ - Use a list in other case
+ - Use exceptionally a form if the everyday use is a one click need (e.g, order a lunch) : the user has to click in one button and then it is done neither more nor less
 
 ### Create the first record : form view guidelines
 
@@ -179,8 +179,8 @@ Generally the user starts from a list or a kanban, when clicking on create, he g
 
 * The form view should be as close as possible from the real business document (e.g. a sale order)
 * Use less field as possible. In a sale order just enter a customer and order line. Other info should be precompleted by default value (warehouse, pricelist, …) 
-- Hide secondary fields in an option or in tabs
-- The next step should always be red (save)
+ - Hide secondary fields in an option or in tabs
+ - The next step should always be red (save)
 
 ### Save the first record
 
@@ -193,8 +193,8 @@ Page view
 
 * If possible, the end of the flow should lead to a feedback. The user needs to test for himself or get a feedback on what he did. For instance, statistics from survey, or send email to himself and check the rendering. 
 * Do some tests throughout the development (in RD Dev)
-- DB_ALL, DB_Base and empty
-- Admin and regular users
+ - DB_ALL, DB_Base and empty
+ - Admin and regular users
 * Be sure you didn't break anything else
 * If you have some doubts, don't hesitate to ask questions
 
@@ -220,8 +220,8 @@ Demo data must :
 Check that the feature is usable by a user or a manager. You have different choices
 
 * For a new application, add users and manager rights 
-- user: can use the app day to day
-- manager: can configure the application
+ - user: can use the app day to day
+ - manager: can configure the application
 * New fields or new feature, add rights in existing application rights 
 * Make it clean on the user form
 
@@ -233,12 +233,13 @@ If you have a improvement to propose, send it to the internal feedback email add
 * Write a good mail subject because it will become the title of the task : [module] short explanation
 * Motivate your idea with at least one use case. Don't say : a lot of clients are asking for it. What's important is WHY they want it.
 
-For the moment, we do not accept new features. 
+For the moment, we do not accept new features. Unless it simplifies many thing.
 
 * Either we accept it right away.
 * Either we set it in red because with have to discuss it
-* Or we cancel it. If we forget to write a justification, feel free to ask on the chatter why we cancelled it.
-
-The Functionnal consultant job often to say NO, or try find simple workaround (like a manuall operation), only after, to propose the SIMPLIEST customization to implement the feature (ie using a 1 day dev server action for 50EUR/month).
-
-If the paid feature is deployed to many instances (it mean that many people are willing to pay 50EUR per month for it) then it should maybe included in standard and feedback should be used. The main goal in RD for most applications is to simplify them and make it more easy to use not to add new features. Dont get me wrong sometimes adding a feature, simplify many thing and should be done.
+* Or we cancel it. If we forget to write a justification, feel free to ask on the chatter why we cancelled it. Many reasons can lead to a decline :  
+ - Too specific
+ - Not an improvement
+ - Can be done quickly with server actions
+ - takes to much time/resources 
+ - ...
