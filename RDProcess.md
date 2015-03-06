@@ -67,7 +67,17 @@ If red, the dev has to pull it back to RD DEV.
 
 # 3. How to write a spec ?
 
-Spec should be in English.
+* Add links of the branch in odoo/dev and the compare link
+* Functional Spec : explain what is the purpose of the task and try to be as clear as possible in specs (even for functional).
+* For « big » changes, we need something clear to make the buzz
+* Technical Spec : explain how you are going to do this. The technical code doesn't belong to the pad
+* Do not change the spec once it has been validated, unless it has been approved in the chatter. 
+* Do not delete the text written by somebody else otherwise you lose track of the spec. Cross the text and explain why it has been removed.
+* If you add a text : put your trigram in front of it and explain the reason why.
+* Deadline : When do you think the development will be done. Keep it up to date.
+* Specific tags : Informing a reason. example : accounting V9, refactoring, Bug, Quickstart, ReleaseNotes, meetingXXX if blocked.
+* Stars : Tasks with a star are urgent/very important
+* Spec should be in English.
 
 Template : 
 
@@ -79,21 +89,43 @@ Template :
 **Purpose**
 **=======**
 
+Why did I create this task ?
+
 **===============**
 **Functional Spec**
 **===============**
+
+What is needed to be done
+Mockups
 
 **==============**
 **Technical Spec**
 **==============**
 
+How is it going to be done. No code, only some hints of what you will do.
+
 **======**
 **Review**
 **======**
 
-when testing : date + comments in bullet points
+When testing : date + comments in bullet points
 
 # 4. Usability Guidelines
+
+* For each screen that is designed, think about the general flow
+- Functionals know better the general flows, don't hesitate to ask questions
+- How would you rate the user experience ? Why ?
+- Help the dev during the whole process
+
+* Ask yourself : 
+- What is the purpose of the task ?
+- At first, don't think about technical limitation
+- Would a non-educated person be able to use what you are developing ?
+- Is this button/field necessary ?
+
+* Think of all possible cases (multi companies, only one module installed or many...)
+
+* Think global : cultural differences, country laws... for example for the sale prices (tax included or excluded). Use American English
 
 ### Main Application
 
