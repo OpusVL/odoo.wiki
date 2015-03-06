@@ -79,34 +79,36 @@ If red, the dev has to pull it back to RD DEV.
 * Stars : Tasks with a star are urgent/very important
 * Spec should be in English.
 
-Template : 
+### Template : 
 
-**PR:**
-**Compare:**
-**Branch:**
+Name : [Module] Task name      
 
-**========**
-**Purpose**
-**=======**
+PR :    
+Compare :     
+Branch :     
+
+**=======**     
+**Purpose**     
+**=======**  
 
 Why did I create this task ?
 
-**===============**
-**Functional Spec**
-**===============**
+**=============**    
+**Functional Spec**    
+**=============**    
 
 What is needed to be done
 Mockups
 
-**==============**
-**Technical Spec**
-**==============**
+**============**    
+**Technical Spec**     
+**============**    
 
 How is it going to be done. No code, only some hints of what you will do.
 
-**======**
-**Review**
-**======**
+**======**    
+**Review**       
+**======**    
 
 When testing : date + comments in bullet points
 
