@@ -5,8 +5,14 @@
 * Technical review = TDE, RIM, JEM
 
 2. Process
+
+
 3. How to write a spec ?
+
+
 4. Usability Guidelines
+
+
 5. Submitting ideas
 
 If you have a improvement to propose, send it to the internal feedback email address (ask the usability team for it).
