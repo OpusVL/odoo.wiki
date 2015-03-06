@@ -25,7 +25,7 @@ Stars : priority tasks have a star. It means that it has to be in the next SaaS
 * Status set on green when both tec and func spec are well written
 
 ### RD Dev
-* Pulled from RD Spec by AL or Usability. OR by the dev from RD Testing BE if task was set in red
+* Pulled from RD Spec by AL or Usability. OR by the dev from RD Testing BE/RD Merge if task was set in red.
 * Development : think about the Usability Guidelines
 * Tags = Hour, Day, Week or Month regarding the length of the task
 * Status red = question
@@ -49,14 +49,21 @@ Stars : priority tasks have a star. It means that it has to be in the next SaaS
 If red, the dev has to pull it back to RD DEV. 
 
 ### RD Merge
-* 
+* Last technical review
+* Status set in green by TDE or RIM
+* If red : check the PR and send it back to Dev if necessary
 
 ### RD Buzz
+* Marketing departement posts on social networks
+* Big changes become a blog post
+* Little changes must be tweeted (even some technical stuff)
 
 ### RD Deployed
+* When it has been merged in master
 
 ### Cancelled
-
+* Tasks that are not validated are cancelled, not deleted
+* The reason is often given in the chatter
 
 # 3. How to write a spec ?
 
@@ -85,7 +92,104 @@ Template :
 **======**
 
 when testing : date + comments in bullet points
+
 # 4. Usability Guidelines
+
+### Main Application
+
+An application is a feature that can be used and installed alone. It depends on none other feature. It corresponds to a particular need. For instance,  I need an application to sale products.
+
+### Check list for main app
+
+* Choose a pertinent business name 
+* Select 2-3 keywords to describe the application 
+* To be available as main app, “application” field is true
+* Select a category (generally corresponding to main menu, main application)
+* Describe the feature in a manifest (screenshot and description)
+* Link an icon
+
+### Features/Options
+
+Available from Settings/Configuration/Apps, the option is a feature linked to a main application. The option will add a feature or some field to the main application. It is business linked. For example, pricelists are linked to the purchase and the sale application.
+
+### Check list for features/options
+
+* Choose a pertinent business name. Include it in an existing separator/label
+* Describe it by a sentence “Use pricelists to adapt your price per customers”. Capital letter then minus
+* Full description in a tootltip
+* Does it need a configuration ? (e.g. Google Sync)
+        *For wizard, add the field inline (purchase max validation)
+        *For external apps (google), add clear procedure + links in the wizard
+
+### Installation/onboarding
+The Application must be directly usable, and easy to use. Guide the user a maximum to help him through first clicks to achieve a business flow.
+
+* Jump to the right menu
+Exception : if the option call a wizard (avoid it when possible)
+The user must directly be in the context where he will work everyday
+Use a menu tip to explain the user what to do
+Guide the user by highlighting buttons (next step = red button)
+
+* List/kanban or form ? Generally, the user jumps to a list or a kanban 
+Use a gallery for context (project, sales team, …)
+Use a kanban if a business process is used for this feature (e.g. opportunities)
+show columns in background
+let the quick create available 
+Use a list in other case
+Use exceptionally a form if the everyday use is a one click need (e.g, order a lunch)
+the user has to click in one button and then it is done neither more nor less
+
+### Create the first record : form view guidelines
+
+Generally the user starts from a list or a kanban, when clicking on create, he gets a form. 
+
+* The form view should be as close as possible from the real business document (e.g. a sale order)
+* Use less field as possible. In a sale order just enter a customer and order line. Other info should be precompleted by default value (warehouse, pricelist, …) 
+- Hide secondary fields in an option or in tabs
+- The next step should always be red (save)
+
+### Save the first record
+
+Page view
+* Once the form is saved, state button must be highlighted (always guide the user)
+* Prefer link near linked field than an action button (e.g, create employee button near applicant’s name) 
+* Always display the next step (task in project)
+
+### Test/Analyse the first record
+
+* If possible, the end of the flow should lead to a feedback. The user needs to test for himself or get a feedback on what he did. For instance, statistics from survey, or send email to himself and check the rendering. 
+* Do some tests throughout the development (in RD Dev)
+- DB_ALL, DB_Base and empty
+- Admin and regular users
+* Be sure you didn't break anything else
+* If you have some doubts, don't hesitate to ask questions
+
+### Configuration
+
+The configuration must be minimalist. Use m2o to quick add some information (tag, contacts, …). Hide some useless menu in technical group (technical menu can be hidden).
+
+To avoid too much configuration 
+* Create data only if fits up to 95% of business needs (stage, survey, …)
+* Object with 2 columns, make them available in creation in m2o to hide the menu
+
+### Tests and demo data
+The new apps/feature must be tested and some demo data are good to help the user understanding the application.
+
+Demo data must :
+* Cover the whole features
+* Be enough, adequate (in a kanban, some in each column)
+* Coherent (if an opportunity is in negociation, it must be linked to a customer and having an history which is useless in “new” stage)
+* Be complete (a partner is not only a name, it is a logo, an address, ...)
+
+### Access rights
+
+Check that the feature is usable by a user or a manager. You have different choices
+
+* For a new application, add users and manager rights 
+- user: can use the app day to day
+- manager: can configure the application
+* New fields or new feature, add rights in existing application rights 
+* Make it clean on the user form
 
 
 # 5. Submitting ideas
