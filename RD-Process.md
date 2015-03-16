@@ -12,7 +12,7 @@
  
 * Stars : priority tasks have a star. It means that it has to be in the next SaaS
 
-![Use Merge Kanban Process](https://www.dropbox.com/s/uj3oxwzinhpn8ca/Projects%20-%20Tasks%20-%20Odoo.png?dl=0)
+![Use Merge Kanban Process](https://dl-web.dropbox.com/get/Projects%20-%20Tasks%20-%20Odoo.png?_subject_uid=344213694&w=AAD5DvwROGbmmWV-3VvWfxIRSCSWuf9FAGix7tDuEsZLCQ)
 
 ### RD Backlog
 
