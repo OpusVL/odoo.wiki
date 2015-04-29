@@ -36,6 +36,8 @@ Expected behavior:
 
 For web or rendering issues, do not forget to specify the operating system and browser you are using.
 
+Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), don't neglect reproducing conditions !
+
 Making Pull Requests
 --------------------
 1. Make sure you have [signed the CLA](https://www.odoo.com/sign-cla)
@@ -43,10 +45,11 @@ Making Pull Requests
 3. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 4. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
 5. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
-6. Do not use Pull Requests to update translations, this is done using an external system (See our [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details) 
-7. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
-8. No conflicts! Rebase off the target branch just before submitting
-9. After Runbot verifies your PR, fix anything that breaks the tests
+6. Explain **why** you are doing a change, not **what** (should be understandable from the diff)
+7. Do not use Pull Requests to update translations, this is done using an external system (See our [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details) 
+8. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
+9. No conflicts! Rebase off the target branch just before submitting
+10. After [Runbot](http://runbot.odoo.com/runbot) verifies your PR, fix anything that breaks the tests
 
 
 Against which version should I submit a patch?
