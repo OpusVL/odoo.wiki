@@ -30,7 +30,7 @@ Translation teams on Transifex
 ------------------------------
 Every language is managed by a dedicated translation team. Anyone is free to join any translation team at any point.
 Within each team, members can have different roles:
-* **Translator**: free to join, can submit translation suggestions (this is your role when you intially join a team)
+* **Translator**: free to join, can submit translation suggestions (this is your role when you initially join a team)
 * **Reviewer**: can approve translation suggestions from Translators
 * **Coordinator**: can manage the members of the team and appoint Reviewers
 
@@ -43,18 +43,18 @@ If no Coordinator is assigned to a language team, [contact us](https://www.trans
 Can I use my own translation software?
 --------------------------------------
 Yes! You can use [Transifex Client](http://docs.transifex.com/client/) to sync your .po files with our sample [.tx/config](https://gist.githubusercontent.com/mart-e/19754ea3bd81e5d67644/raw/5a1e07f0ba466b33c2dd42864209c87a5c1234e3/config) file.
-This will allow you to get and send the translations of all resources (modules) at one.
+This will allow you to get and send the translations of all resources (modules) at once.
 
 Typical commands:
 
-* `$ tx pull -r "odoo-8.*" -l fr --mode reviewed` # get all reviewed translations for Odoo 8.0 in French
-* `$ tx pull -s -r "odoo-7.*"` # get all source terms (.pot) for Odoo 7.0
-* `$ tx push -s -r "odoo-8.crm" -l es` # send my Spanish translation suggestions for the crm module for Odoo 8.0
+* `tx pull -r "odoo-8.*" -l fr --mode reviewed` # get all reviewed translations for Odoo 8.0 in French
+* `tx pull -s -r "odoo-7.*"` # get all source terms (.pot) for Odoo 7.0
+* `tx push -s -r "odoo-8.crm" -l es` # send my Spanish translation suggestions for the crm module for Odoo 8.0
 
 Please refer to the [Transifex client documentation](http://docs.transifex.com/client/) for more information.
 
-When will be my translations appear in the software (or in GitHub)?
--------------------------------------------------------------------
+When will my translations appear in the software (or in GitHub)?
+----------------------------------------------------------------
 Your translations first need to be reviewed by a reviewer from your translation team.
 Approved translations are then pulled weekly (on Mondays) in the Odoo source code, and will therefore appear in the source code of Odoo stable branches and Odoo installation packages ([nightly builds](https://nightly.odoo.com)).
 
