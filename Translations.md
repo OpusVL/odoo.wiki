@@ -1,5 +1,5 @@
 ***
-DRAFT
+*This page is a draft of the new translation documentation. The translation are currently still handled on Launchpad, NOT on Transifex yet!*
 ***
 
 
