@@ -37,6 +37,7 @@ Within each team, members can have different roles:
 Translators submit translation suggestions for any language and need the validation of reviewers before their translations are used in Odoo.
 
 If your language is not yet present in the [list of languages](https://www.transifex.com/projects/p/odoo-8/) and you are motivated enough to manage the team, you can request the addition of this language (link on the list of languages).
+We accept localized versions of a language (e.g. `fr_BE`) but only to store the terms different than the master language (`fr`). Do not request the addition of a localized version for the main country (e.g. no need for a `fr_FR` or `de_DE`).
 
 If no Coordinator is assigned to a language team, [contact us](https://www.transifex.com/messages/compose/mart_e/) to require the appointment of a coordinator.
 
