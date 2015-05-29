@@ -13,7 +13,7 @@ Please click on each topic to see more details.
 | [Apps](#apps)            | <pre>Done</pre>      | The Apps platform has been updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
 | [Mailing Lists](#mailing-lists)         | <pre>Done</pre>      | Migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists. LP lists still open temporarily |
-| [Tech/Comm Doc](#technical--community-documentation)             | <pre>In Progress</pre>      | Technical documentation [available](https://www.odoo.com/documentation/8.0/). Community doc should move to [Odoo wiki](https://github.com/odoo/odoo/wiki) |
+| [Tech/Comm Doc](#technical--community-documentation)             | <pre>Done</pre>      | Technical documentation [available](https://www.odoo.com/documentation/8.0/). Extra community documentation moved to [this wiki](https://github.com/odoo/odoo/wiki) |
 | [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | Will be updated for v8 and posted in the form of editable FAQ entries (cookbook style) on [Help](http://help.odoo.com) | 
 
 > Note 1: This list will be updated as we progress, some plans will still change.
@@ -134,9 +134,8 @@ Mailing list archives will stay available for the foreseeable future (on LP itse
 The technical/developer documentation has been moved to the [official source tree](https://github.com/odoo/odoo/tree/8.0/doc) in RST format, and can be edited by anyone through GitHub's Pull Request system. It is published automatically on the [Odoo.com website](https://www.odoo.com/documentation/8.0/).
 The [technical memento](https://www.odoo.com/files/memento/OpenERP_Technical_Memento_latest.pdf) is being updated for v8 as well and should be available in this form soon too.
 
-The community book will likely be moved to the [Odoo wiki](https://github.com/odoo/odoo/wiki)
-
-Both are likely to remain in English only.
+Specific community documentation (e.g. how to contribute, etc.) have been moved to [this wiki](https://github.com/odoo/odoo/wiki).
+Everything is likely to remain in English only.
 
 
 # Functional Documentation
