@@ -1,11 +1,11 @@
-Welcome to the Odoo technical wiki
+## Odoo Technical Guidelines
 
 * [[Contributing]]
 * [Translating](https://github.com/odoo/odoo/wiki/Translations)
 * [Technical Documentation](https://www.odoo.com/documentation/8.0/)
 * [[GitHub Transition]] summary page.
 
-## Useful pull request filters
+**Useful pull request filters**
 
 - [Pull requests assigned to me](https://github.com/pulls/assigned)
 - [External pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARDWIP+-label%3AOE+is%3Aopen+sort%3Aupdated-desc)
@@ -14,7 +14,7 @@ Welcome to the Odoo technical wiki
 - [Odoo Enterprise pull request](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3AOE+is%3Aopen+)
 - [Odoo Internal RD pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3ARDWIP+is%3Aopen+) 
 
-## Useful issue filters
+**Useful issue filters**
 
 - [Issues assigned to me](https://github.com/issues/assigned)
 - [Unqualified bugs](https://github.com/odoo/odoo/issues?q=is%3Aopen+is%3Aissue+no%3Alabel+no%3Aassignee)
