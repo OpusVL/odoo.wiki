@@ -65,7 +65,7 @@ It is okay to [make a Pull Request](https://github.com/odoo/odoo/wiki/Contributi
 
 Translations License
 --------------------
-As was the case on Launchpad previously, Odoo translations are contributed and published under the Simplified BSD License. By contributing translations to the Odoo project you agree to publish them under the terms of the license. The text of the license is as follows: 
+As was the case on Launchpad previously, Odoo translations are contributed and published under the Simplified BSD License. By contributing translations to the Odoo project you agree to publish them under the terms of the license. This does not affect your original copyright on the translations. The text of the license is as follows: 
 ```
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
