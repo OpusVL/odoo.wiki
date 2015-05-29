@@ -1,6 +1,7 @@
 Welcome to the Odoo technical wiki
 
 * [[Contributing]]
+* [Translating](https://github.com/odoo/odoo/wiki/Translations)
 * [Technical Documentation](https://www.odoo.com/documentation/8.0/)
 * [[GitHub Transition]] summary page.
 
