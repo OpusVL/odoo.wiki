@@ -1,6 +1,3 @@
-> **IMPORTANT**: Don't panic! The transition does not happen all at once, and we will try to preserve as much as possible in the process. Existing bugs, branches, merge proposals, etc. will stay available for the foreseeable future.  
-> => **Please read on...**
-
 # Transition Status
 Please click on each topic to see more details.  
 
@@ -12,7 +9,7 @@ Please click on each topic to see more details.
 | [Nightly](#nightly)            | <pre>Done</pre>      | Install packages for all versions now built from GitHub source, see [Nightly](http://nightly.odoo.com) (Debian/RPM/Source/Windows). | 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
 | [Merge Proposals](#merge-proposals)           |  <pre>Done</pre>     | LP MPs stay on LP. New ones = Pull Requests on GitHub.          |
-| [Translations](#translations)          |  <pre>In Progress</pre>         | Translators [actively working](#translations) for Odoo 8 on LP. [Transifex](https://www.transifex.com/) or similar tooling to develop for post-v8 future. |
+| [Translations](#translations)          |  <pre>Done</pre>         | [Moved to Transifex](https://github.com/odoo/odoo/wiki/Translations)
 | [Apps](#apps)            | <pre>Done</pre>      | The Apps platform has been updated to add support for GitHub repositories (while preserving bzr compatibility). | 
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
 | [Mailing Lists](#mailing-lists)         | <pre>Done</pre>      | Migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists. LP lists still open temporarily |
@@ -120,18 +117,8 @@ New contributions should come in the form of GitHub pull requests, which will au
 
 
 # Translations
-Launchpad's translation infrastructure is quite unique, and we have many translations teams working on a complex translation workflow. GitHub has no built-in support for translations, so setting up an automated GitHub-based workflow will take some time.
-
-Translators can continue to work on Launchpad for Odoo 8 branches in the mean time, in the 3 legacy projects:
- - Addons 8.0 https://translations.launchpad.net/openobject-addons/8.0/+translations
- - Server 8.0 https://translations.launchpad.net/openobject-server/8.0/+translations
- - Web 8.0 https://translations.launchpad.net/openerp-web/8.0/+translations
-
-Synchronization is done both ways:
- - When significant changes have occurred in the source code, new POT files are exported in GitHub and then copied to the corresponding LP branches
- - Every day Launchpad exports new translations into the translation branches (bazaar). Those are copied over to the corresponding GitHub branches every few weeks, and more regularly when a release date is close.
-
-We are preparing a new translation process more tightly integrated with GitHub, and probably built on top of [Transifex](https://www.transifex.com/).
+The original translation process and translations teams have been moved to Transifex.com as of May 2015.
+For more information see the dedicated [wiki page](https://github.com/odoo/odoo/wiki/Translations).
 
 # Apps
 The [Odoo Apps](https://www.odoo.com/apps) library (formerly OpenERP Apps) has been updated to support git branches in addition to existing bzr branches.
