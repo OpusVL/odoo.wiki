@@ -122,3 +122,7 @@ Meaning of labels
 - **wishlist**: new feature, to discuss whether it will be integrated
 - **RDWIP**: Internal pull request, work in progress (by Odoo R&D team)
 - **OE**: pull request created to solve an Odoo enterprise ticket
+
+Credits
+-------
+Odoo uses [BrowserStack](http://www.browserstack.com) for cross-browser integration tests.
