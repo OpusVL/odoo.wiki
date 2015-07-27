@@ -8,7 +8,7 @@ Reporting Issues
 5. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
 6. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request or an Odoo Enterprise support ticket
 
-**⚠ If you think you need to report a security vulnerability, please see our [Responsible Disclosure](https://www.odoo.com/page/responsible-disclosure) page.**
+**⚠ If you think you need to report a security vulnerability, please see our [Responsible Disclosure](https://www.odoo.com/page/responsible-disclosure) page. <br/> Our security issues archive can be found [here](https://github.com/odoo/odoo/issues?q=is%3Aissue+label%3ASecurity).**
 
 If later on you create a pull request solving an opened issue, do not forget to reference it in your pull request (e.g.: "This patch fixes issue #42").
 
