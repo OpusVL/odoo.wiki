@@ -64,6 +64,14 @@ Is it possible to modify master terms in Odoo?
 We prefer not to do it for stable Odoo versions at all. Changing the master terms (even a simple typo) would discard every existing translation for this term.
 It is okay to [make a Pull Request](https://github.com/odoo/odoo/wiki/Contributing#making-pull-requests) on GitHub for changing master terms in the development version (`master`), however.
 
+How to translate my chart of account into multiple languages?
+-------------------------------------------------------------
+A localization module (named `l10n_*`) contains the list of accounts, journals, taxes in a defined country. By default these names are untranslatable. For countries with multiple official languages (e.g. Belgium or Switzerland), these objects can be translated in some defined languages (check `l10n_be` or `l10n_ch` for practical implementation detail). The translations are however **not** published on Transifex as should be translatable only in the country's official languages. The translations files are located inside a `i18n_extra/` folder in the module tree.
+
+* Find or create the translation inside the localization `i18n_extra`folder (e.g. the Dutch translations of `l10n_be` will be in `addons/l10n_be/i18n_extra/nl_BE.po`). If not present a template file (`.pot`) should be present to create the new translation.
+* Open the file using an external translation tool (e.g. [Poedit](https://poedit.net/)) and start translating
+* Once the translation done, [create a Pull Request](https://github.com/odoo/odoo/wiki/Contributing#making-pull-requests) to submit your translations
+
 Translations License
 --------------------
 As was the case on Launchpad previously, Odoo translations are contributed and published under the Simplified BSD License. By contributing translations to the Odoo project you agree to publish them under the terms of the license. This does not affect your original copyright on the translations. The text of the license is as follows: 
