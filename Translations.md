@@ -20,6 +20,7 @@ After registering on Transifex, you can access the translations for any Odoo pro
 Links to the current Odoo translations:
 * [Version 7.0](https://www.transifex.com/projects/p/odoo-7/)
 * [Version 8.0](https://www.transifex.com/projects/p/odoo-8/)
+* [Version 9.0](https://www.transifex.com/projects/p/odoo-9/)
 
 Translation teams on Transifex
 ------------------------------
