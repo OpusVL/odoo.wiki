@@ -66,7 +66,7 @@ It is okay to [make a Pull Request](https://github.com/odoo/odoo/wiki/Contributi
 
 How to translate my chart of account into multiple languages?
 -------------------------------------------------------------
-A localization module (named `l10n_*`) contains the list of accounts, journals, taxes in a defined country. Most terms (journals, taxes names...) present into the localizations are *not* translatable and the remaining ones (e.g. report names) are usually not in English and not translated (it's ok to just copy the source in your translation).
+A localization module (named `l10n_*`) contains the list of accounts, journals, taxes in a defined country. Most terms (journals, taxes names...) present into the localizations are **not** translatable and the remaining ones (e.g. report names) are usually not in English and not translated (it's ok to just copy the source in your translation).
 
 Some countries  (e.g. Belgium or Switzerland) have multiple official languages and these objects can be translated in some defined languages (check `l10n_be` or `l10n_ch` for practical implementation detail). The translations are however **not** published on Transifex as should be translatable only in the country's official languages. The translations files are located inside a `i18n_extra/` folder in the module tree.
 
