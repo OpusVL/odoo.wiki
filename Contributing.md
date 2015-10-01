@@ -38,6 +38,8 @@ Expected behavior:
 
 For web or rendering issues, do not forget to specify the operating system and browser you are using.
 
+When appropriate please provide screenshots and/or screencast demonstrating the issue.
+
 Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), don't neglect reproducing conditions !
 
 Translating Odoo
