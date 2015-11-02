@@ -89,6 +89,8 @@ For a better translation, it is often useful to know the context of use. While t
   * `selection:...`: one of the possible value in a selection
   * `code:addons/...`: a message triggered inside the python code, typically an error message for the user. The path indicates the file and line where this error is launched from.
 
+But in the end, the best way is often to check on a Odoo instance directly. To do so, the easiest is probably to use the [Runbot](http://runbot.odoo.com/runbot), where you can test the different Odoo installations with all modules installed.
+
 Translations License
 --------------------
 As was the case on Launchpad previously, Odoo translations are contributed and published under the Simplified BSD License. By contributing translations to the Odoo project you agree to publish them under the terms of the license. This does not affect your original copyright on the translations. The text of the license is as follows: 
