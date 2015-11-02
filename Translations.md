@@ -74,6 +74,21 @@ Some countries  (e.g. Belgium or Switzerland) have multiple official languages a
 * Open the file using an external translation tool (e.g. [Poedit](https://poedit.net/)) and start translating
 * Once the translation done, [create a Pull Request](https://github.com/odoo/odoo/wiki/Contributing#making-pull-requests) to submit your translations
 
+How to determine where a term comes from?
+-----------------------------------------
+For a better translation, it is often useful to know the context of use. While this part requires more technical knowledge of Odoo, Transifex indicates the source of the term.
+
+![transifex-occurence](https://cloud.githubusercontent.com/assets/564822/10880029/25b58cf0-8158-11e5-89d7-67908af4fdf4.png)
+
+**Resource**: the module the term comes from, in above example, the "sale" module.
+**Occurrence**: the reference (or list of references) where this term is used. Here is a few example of references used in Odoo 9.0:
+  * `model:ir.model.fields,field_description:...`: the label of a field
+  * `model:ir.ui.view,arch_db:...`: the content of a view
+  * `model:ir.ui.menu,name:...`: the name of a menu
+  * `model:ir.filters,name:...`: a search filter
+  * `selection:...`: one of the possible value in a selection
+  * `code:addons/...`: a message triggered inside the python code, typically an error message for the user. The path indicates the file and line where this error is launched from.
+
 Translations License
 --------------------
 As was the case on Launchpad previously, Odoo translations are contributed and published under the Simplified BSD License. By contributing translations to the Odoo project you agree to publish them under the terms of the license. This does not affect your original copyright on the translations. The text of the license is as follows: 
