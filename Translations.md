@@ -76,18 +76,18 @@ Some countries  (e.g. Belgium or Switzerland) have multiple official languages a
 
 How to determine where a term comes from?
 -----------------------------------------
-For a better translation, it is often useful to know the context of use. While this part requires more technical knowledge of Odoo, Transifex indicates the source of the term.
+For a better translation, it is often useful to know the context in which a term is used. While this part requires more technical knowledge of Odoo, it can be useful to check Transifex indicates the source of the term.
 
 ![transifex-occurence](https://cloud.githubusercontent.com/assets/564822/10880029/25b58cf0-8158-11e5-89d7-67908af4fdf4.png)
 
 **Resource**: the module the term comes from, in above example, the "sale" module.
 **Occurrence**: the reference (or list of references) where this term is used. Here is a few example of references used in Odoo 9.0:
-  * `model:ir.model.fields,field_description:...`: the label of a field
-  * `model:ir.ui.view,arch_db:...`: the content of a view
-  * `model:ir.ui.menu,name:...`: the name of a menu
-  * `model:ir.filters,name:...`: a search filter
-  * `selection:...`: one of the possible value in a selection
-  * `code:addons/...`: a message triggered inside the python code, typically an error message for the user. The path indicates the file and line where this error is launched from.
+  * model:ir.model.**fields**,field_description:purchase.field_purchase_order_date_order _the label of the field date_order from a purchase order_
+  * model:ir.ui.**view**,arch_db:sale.view_order_form _the content of the view of the sale order_
+  * model:ir.ui.**menu**,name:account.menu_finance_entries: _the name of the finance menu_
+  * model:ir.**filters**,name:crm.filter_usa_lead: _the search filter for leads from USA_
+  * **selection**:calendar.event,week_list:0 _one of the possible value in a selection field of calendar_
+  * **code**:addons/hr/hr.py:119: _a message triggered inside the python code, typically an error message for the user. The path `addons/hr/hr.py:119` indicates the file of hr module and line 119 where this code is executed._
 
 But in the end, the best way is often to check on a Odoo instance directly. To do so, the easiest is probably to use the [Runbot](http://runbot.odoo.com/runbot), where you can test the different Odoo installations with all modules installed.
 
