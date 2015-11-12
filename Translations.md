@@ -21,6 +21,7 @@ Links to the current Odoo translations:
 * [Version 7.0](https://www.transifex.com/projects/p/odoo-7/)
 * [Version 8.0](https://www.transifex.com/projects/p/odoo-8/)
 * [Version 9.0](https://www.transifex.com/projects/p/odoo-9/)
+* [Documentation 9.0](https://www.transifex.com/projects/p/odoo-9-doc/)
 
 Translation teams on Transifex
 ------------------------------
