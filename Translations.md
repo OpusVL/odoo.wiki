@@ -58,7 +58,7 @@ Approved translations are then pulled regularly in the Odoo source code, and wil
 The expected synchronization frequency is as follows:
 
  * **8.0** and **9.0:** weekly (on Sundays)
- * **7.0:** every two weeks (on Mondays)
+ * **7.0:** monthly
 
 Is it possible to modify master terms in Odoo?
 ----------------------------------------------
