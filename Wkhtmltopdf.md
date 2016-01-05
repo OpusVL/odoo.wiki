@@ -6,3 +6,4 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
   - `--dpi` parameter [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), causes ugly/broken layout 
   - [fails to execute external JS file in header/footer](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2183), (supposedly fixed in 0.12.3)
 * ``0.12.3(.*)``: not released yet
+  - `--dpi` parameter still [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), causes ugly/broken layout 
