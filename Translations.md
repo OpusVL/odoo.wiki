@@ -53,8 +53,7 @@ Please refer to the [Transifex client documentation](http://docs.transifex.com/c
 
 When will my translations appear in the software (or in GitHub)?
 ----------------------------------------------------------------
-Your translations first need to be reviewed by a reviewer from your translation team.
-Approved translations are then pulled regularly in the Odoo source code, and will therefore appear automatically in the source code of Odoo stable branches and Odoo installation packages ([nightly builds](https://nightly.odoo.com)).  
+Submitted translations are then pulled regularly in the Odoo source code, and will therefore appear automatically in the source code of Odoo stable branches and Odoo installation packages ([nightly builds](https://nightly.odoo.com)).  
 The expected synchronization frequency is as follows:
 
  * **8.0** and **9.0:** weekly (on Sundays)
