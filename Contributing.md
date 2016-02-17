@@ -19,7 +19,7 @@ When reporting an issue or creating a pull request, please **use the following t
 
 Impacted versions:
  
- - 8.0
+ - 9.0
  
 Steps to reproduce:
  
@@ -72,7 +72,7 @@ Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the las
   * changes in the API (method signature or return format)
   * changes requiring an update of the database (e.g. new fields) 
   * new features
-* **`odoo/X.0`** (last stable version, currently **8.0**) for:
+* **`odoo/X.0`** (last stable version, currently **9.0**) for:
   * bug fixes that do not violate the [stable guidelines](#what-does-stable-mean)
 
 
