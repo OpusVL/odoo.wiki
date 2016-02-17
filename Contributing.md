@@ -64,7 +64,7 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-Fixes made in supported versions (currently **7.0**, **8.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. No need to create a pull request for master if there is one for 8.0, for example.
+Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. No need to create a pull request for master if there is one for 8.0, for example.
 
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
