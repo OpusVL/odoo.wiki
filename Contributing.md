@@ -42,11 +42,6 @@ When appropriate please provide screenshots and/or screencast demonstrating the 
 
 Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), don't neglect reproducing conditions !
 
-Translating Odoo
-----------------
-See the dedicated [[Translations]] page.
-
-
 Making Pull Requests
 --------------------
 1. Make sure you have [signed the CLA](https://www.odoo.com/sign-cla)
