@@ -63,12 +63,13 @@ Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the las
 
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
-* **`odoo/master`** for:
-  * changes in the API (method signature or return format)
-  * changes requiring an update of the database (e.g. new fields) 
-  * new features
-* **`odoo/X.0`** (last stable version, currently **9.0**) for:
-  * bug fixes that do not violate the [stable guidelines](#what-does-stable-mean)
+|What              |7.0|8.0|9.0|master|
+|------------------|---|---|---|------|
+|Bug fix           |✓  |✓  |✓  |❌     |
+|Localizations     |✓  |✓  |✓  |✓     |
+|Payment providers |❌  |✓  |✓  |✓     |
+|Shipping providers|❌  |❌  |✓  |✓     |
+|Unstable changes  |❌  |❌  |❌  |✓     |
 
 
 What does "Stable" mean?
@@ -119,7 +120,7 @@ Meaning of labels
 - **confirmed**: issue was validated by qualification team
 - **need review**: a second level of review is required
 - **wishlist**: new feature, to discuss whether it will be integrated
-- **RDWIP**: Internal pull request, work in progress (by Odoo R&D team)
+- **RD**: Internal pull request, work in progress (by Odoo R&D team)
 - **OE**: pull request created to solve an Odoo enterprise ticket
 
 Credits
