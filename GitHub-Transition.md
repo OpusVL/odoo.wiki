@@ -4,7 +4,7 @@ Please click on each topic to see more details.
 |  Topic                | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
 | [Source Code](#source-code)           |  <pre>Done</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk from 900MB to 400MB. <br/> 7.0 on LP might receive GitHub replays for a limited time. |
-| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v9 |
+| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v10 |
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
 | [Nightly](#nightly)            | <pre>Done</pre>      | Install packages for all versions now built from GitHub source, see [Nightly](http://nightly.odoo.com) (Debian/RPM/Source/Windows). | 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
@@ -14,7 +14,7 @@ Please click on each topic to see more details.
 | [Help / FAQ](#help--faq)            | <pre>Done</pre>             | Moved to new platform on www.odoo.com/forum
 | [Mailing Lists](#mailing-lists)         | <pre>Done</pre>      | Migrated to [odoo.com](https://www.odoo.com/page/odoo-community) mail groups, as GitHub does not have lists. LP lists still open temporarily |
 | [Tech/Comm Doc](#technical--community-documentation)             | <pre>Done</pre>      | Technical documentation [available](https://www.odoo.com/documentation/8.0/). Extra community documentation moved to [this wiki](https://github.com/odoo/odoo/wiki) |
-| [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | Will be updated for v8 and posted in the form of editable FAQ entries (cookbook style) on [Help](http://help.odoo.com) | 
+| [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | See https://www.odoo.com/documentation/user/9.0/ | 
 
 > Note 1: This list will be updated as we progress, some plans will still change.
   
@@ -139,7 +139,7 @@ Everything is likely to remain in English only.
 
 
 # Functional Documentation
-The functional documentation for v8 is being rewritten/updated and will be published in the form of cookbook recipes on the new [Odoo Help](https://help.odoo.com) platform, as FAQ entries. Selected FAQ entries will be structured with a Table of Contents, and will be editable by everyone according to their karma.
+The functional documentation is being rewritten/updated at https://www.odoo.com/documentation/user/9.0/
 
 The functional documentation archives (older versions) will be preserved as long as possible at their old locations.
 
