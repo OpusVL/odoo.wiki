@@ -1,4 +1,4 @@
-[Website](https://www.odoo.com) | [Online Demo](https://www.odoo.com/start) | [Community](https://www.odoo.com/page/community) | [Documentation](https://www.odoo.com/page/documentation) | [Help](https://www.odoo.com/forum/Help-1)
+[Website](https://www.odoo.com) | [Online Demo](https://www.odoo.com/start) | [Community](https://www.odoo.com/page/community) | [Documentation](https://www.odoo.com/documentation) | [Help](https://www.odoo.com/forum/Help-1)
 
 ***
 
