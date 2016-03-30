@@ -59,10 +59,6 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. No need to create a pull request for master if there is one for 8.0, for example.
-
-![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
-
 |What              |7.0|8.0|9.0|master|
 |------------------|---|---|---|------|
 |Bug fix           |✓  |✓  |✓  |❌     |
@@ -70,6 +66,12 @@ Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the las
 |Payment providers |❌  |✓  |✓  |✓     |
 |Shipping providers|❌  |❌  |✓  |✓     |
 |Unstable changes  |❌  |❌  |❌  |✓     |
+
+
+**Note:** Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. Please do not create a pull requests with the same patch on multiple target branches.
+
+![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
+
 
 
 What does "Stable" mean?
