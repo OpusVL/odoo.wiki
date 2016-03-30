@@ -68,8 +68,10 @@ Against which version should I submit a patch?
 |Unstable changes  |❌  |❌  |❌  |✓     |
 
 
-**Note:** Fixes made in supported versions (currently **7.0**, **8.0**, **9.0**  + the last **saas-x** branch) will be forward ported to later versions periodically. Please do not create a pull requests with the same patch on multiple target branches.
+**Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
+Fixes made in LTS versions (currently 7.0, 8.0, 9.0) will be forward ported to later versions periodically. 
 
+Here is how you see/change the target branch for your PR:
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
 
