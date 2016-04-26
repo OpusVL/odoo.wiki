@@ -98,7 +98,7 @@ How can I translate Odoo in my language?
 ----------------------------------------
 The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations.
 
-The translations are currently still handled on Launchpad. See [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details.
+The translations are currently handled on Transifex. See [Translations](https://github.com/odoo/odoo/wiki/Translations) page for details.
 
 Why was my issue closed without merging?
 ----------------------------------------
