@@ -10,6 +10,6 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
   Known problems:
   - `--dpi` parameter [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), causes ugly/broken layout (using `zoom` could be a partial workaround but requires complex ratio computations on win32 due to default dpi)
   - [fails to execute external JS file in header/footer](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2183)  (Supposedly fixed in 0.12.3)
-* ``0.12.3[.*]``: not released yet, as of 1/1/2016  
+* ``0.12.3[.*]``: not recommended.
   Known problems:
   - `--dpi` parameter still [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), see 0.12.2
