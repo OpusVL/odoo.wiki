@@ -22,4 +22,4 @@ This internal page contains guidelines for outside contributors helping with the
   - A PR should address one single purpose and should be minimalistic.
 
 # Help
-Don't hesitate to ask @odony or @mart-e for help if you are unsure about something, as usual. And don't hesitate to act anyway if we don't answer fast enough. You can always drop a note/mention and ask us to review later.
+Don't hesitate to ask @odony or @mart-e for help if you are unsure about something, as usual. And don't hesitate to act anyway if they don't answer fast enough. You can always drop a note/mention and ask us to review later.
