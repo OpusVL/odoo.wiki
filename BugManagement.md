@@ -13,7 +13,29 @@ This internal page contains guidelines for outside contributors helping with the
   - For now using explicit labels for series (8.0, 9.0, ..) would seem to represent a huge administrative burden and be basically redundant with the current convention in titles. And the convention can be used by every bug reporter.
 - Guidelines for good bug reports are also in the [[Contributing]] guide.
 - Issues that are redundant with their PR can be freely closed with an explanation.
-- Assignation: you can directly assign a responsible Odoo developer if they were the last person to modify the problematic code, or if you know this is their area of expertise (e.g. @qdp-odoo for accounting, @jco-odoo for stock/mrp, @rco-odoo for new api, @mart-e for translations, @sle-odoo for reports/web assets, @Gorash for the website editor, @qsm-odoo for themes/LESS/CSS, etc.)
+- Issues that are not sufficiently detailed (e.g. no steps to reproduce) can be closed if the poster does not respond to clarification requests - but please ask for info first, with a link to the [issue template](https://github.com/odoo/odoo/wiki/Contributing#reporting-issues).
+- Assignation: you can directly assign a responsible Odoo developer if they were the last person to modify the problematic code, or if you know this is their area of expertise. Some examples (may or may not be up-to-date):
+
+| Name                 | Topic                                   |
+| ---                  | ---                                     |
+| @rco-odoo            | New API, framework                      |
+| @xmo-odoo            | CSV import                              |
+| @qdp-odoo            | Accounting, Accounting reports          |
+| @jco-odoo            | Stock, MRP                              |
+| @gde-odoo, @aab-odoo | Discuss, 9.0 Web client, Livechat       |
+| @tde-odoo            | Mail, Porting modules to new API        |
+| @Gorash              | Website editor                          |
+| @jke-odoo            | CRM, eCommerce                          |
+| @mart-e              | Translations                            |
+| @sle-odoo            | QWeb assets, Reports, Mobile apps       |
+| @tac-odoo            | Awesome timesheets                      |
+| @qsm-odoo            | LESS/CSS themes                         |
+| @KangOl              | Migrations, OAuth                       |
+| @dbo-odoo            | 9.0 contracts, website_quotes           |
+| @nim-odoo            | 9.0 sales, timesheets, purchase         |
+| @apr-odoo            | Usability, on-boarding                  |
+| ...                  | ... Feel free to amend...               |
+
 
 # Pull Requests
 - Never merge them
