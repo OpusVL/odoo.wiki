@@ -25,7 +25,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @gde-odoo, @aab-odoo | Discuss, 9.0 Web client, Livechat       |
 | @tde-odoo            | Mail, Porting modules to new API        |
 | @Gorash              | Website editor                          |
-| @jke-odoo            | CRM, eCommerce                          |
+| @jke-odoo            | CRM, website_(sale|forum|blog|...)      |
 | @mart-e              | Translations                            |
 | @sle-odoo            | QWeb assets, Reports, Mobile apps       |
 | @tac-odoo            | Awesome timesheets                      |
