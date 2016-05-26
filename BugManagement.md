@@ -19,7 +19,7 @@ This internal page contains guidelines for outside contributors helping with the
 | Name                 | Topic                                   |
 | ---                  | ---                                     |
 | @rco-odoo            | New API, framework/ORM                  |
-| @xmo-odoo            | CSV import                              |
+| @xmo-odoo            | CSV import, Documentation,              |
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, 9.0 Web client                 |
@@ -28,7 +28,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @jem-odoo            | IM/Livechat v8, Porting modules to new API |
 | @Gorash              | Website editor, QWeb assets             |
 | @jke-odoo            | CRM, website_(sale\|forum\|blog\|...)   |
-| @mart-e              | Translations, Access Rights, Gamification |
+| @mart-e              | Translations, Access Rights, Documentation, Gamification |
 | @sle-odoo            | QWeb assets, Reports, Mobile apps, Install packages, Docker images  |
 | @tac-odoo            | Awesome timesheets                      |
 | @qsm-odoo            | LESS/CSS themes                         |
