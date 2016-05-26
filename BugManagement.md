@@ -19,7 +19,7 @@ This internal page contains guidelines for outside contributors helping with the
 | Name                 | Topic                                   |
 | ---                  | ---                                     |
 | @rco-odoo            | New API, framework/ORM                  |
-| @xmo-odoo            | CSV import, Documentation,              |
+| @xmo-odoo            | CSV import, Documentation               |
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, 9.0 Web client                 |
@@ -40,7 +40,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @fwi-odoo            | Ebay/Amazon integration, VOIP           |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
 | @dmo-odoo            | Odoo Apps, Website forms                |
-| @odo-odoo            | Security, Authentication, Access Rights, API compatibility |
+| @odony               | Security, Authentication, Access Rights, API compatibility |
 | ...                  | ... Feel free to amend...               |
 
 
