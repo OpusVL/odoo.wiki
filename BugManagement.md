@@ -18,22 +18,27 @@ This internal page contains guidelines for outside contributors helping with the
 
 | Name                 | Topic                                   |
 | ---                  | ---                                     |
-| @rco-odoo            | New API, framework                      |
+| @rco-odoo            | New API, framework/ORM                  |
 | @xmo-odoo            | CSV import                              |
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
-| @gde-odoo, @aab-odoo | Discuss, 9.0 Web client, Livechat       |
+| @gde-odoo            | Discuss, 9.0 Web client                 |
+| @aab-odoo            | Discuss, 9.0 Web client, Livechat, Docker images  |
 | @tde-odoo            | Mail, Porting modules to new API        |
-| @Gorash              | Website editor                          |
-| @jke-odoo            | CRM, website_(sale\|forum\|blog\|...)      |
-| @mart-e              | Translations                            |
-| @sle-odoo            | QWeb assets, Reports, Mobile apps       |
+| @Gorash              | Website editor, QWeb assets             |
+| @jke-odoo            | CRM, website_(sale\|forum\|blog\|...)   |
+| @mart-e              | Translations, Access Rights             |
+| @sle-odoo            | QWeb assets, Reports, Mobile apps, Install packages, Docker images  |
 | @tac-odoo            | Awesome timesheets                      |
 | @qsm-odoo            | LESS/CSS themes                         |
 | @KangOl              | Migrations, OAuth                       |
 | @dbo-odoo            | 9.0 contracts, website_quotes           |
 | @nim-odoo            | 9.0 sales, timesheets, purchase         |
 | @apr-odoo            | Usability, on-boarding                  |
+| @csn-odoo            | Accounting, Yodlee/Plaid integration    |
+| @fwi-odoo            | Ebay/Amazon integration, VOIP           |
+| @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
+| @odo-odoo            | Security, Authentication, Access Rights, API compatibility |
 | ...                  | ... Feel free to amend...               |
 
 
