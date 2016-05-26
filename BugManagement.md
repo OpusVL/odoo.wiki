@@ -23,8 +23,9 @@ This internal page contains guidelines for outside contributors helping with the
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, 9.0 Web client                 |
-| @aab-odoo            | Discuss, 9.0 Web client, Livechat, Docker images  |
+| @aab-odoo            | Discuss, 9.0 Web client, IM/Livechat v9, Docker images  |
 | @tde-odoo            | Mail, Porting modules to new API        |
+| @jem-odoo            | IM/Livechat v8, Porting modules to new API |
 | @Gorash              | Website editor, QWeb assets             |
 | @jke-odoo            | CRM, website_(sale\|forum\|blog\|...)   |
 | @mart-e              | Translations, Access Rights             |
@@ -38,6 +39,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @csn-odoo            | Accounting, Yodlee/Plaid integration    |
 | @fwi-odoo            | Ebay/Amazon integration, VOIP           |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
+| @dmo-odoo            | Odoo Apps, Website forms                |
 | @odo-odoo            | Security, Authentication, Access Rights, API compatibility |
 | ...                  | ... Feel free to amend...               |
 
