@@ -33,7 +33,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @tac-odoo            | Awesome timesheets                      |
 | @qsm-odoo            | LESS/CSS themes                         |
 | @KangOl              | Migrations, OAuth                       |
-| @dbo-odoo            | 9.0 contracts, website_quotes           |
+| @dbo-odoo            | 9.0 Subscriptions, Online Quotes        |
 | @nim-odoo            | 9.0 sales, timesheets, purchase         |
 | @apr-odoo            | Usability, on-boarding                  |
 | @csn-odoo            | Accounting, Yodlee/Plaid integration    |
