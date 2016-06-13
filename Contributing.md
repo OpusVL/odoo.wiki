@@ -100,6 +100,14 @@ The translations are managed on a different platform than GitHub and synchronise
 
 The translations are currently handled on Transifex. See [Translations](https://github.com/odoo/odoo/wiki/Translations) page for details.
 
+How can I improve the documentation?
+------------------------------------
+There is two documentations for Odoo. The [Technical](https://www.odoo.com/documentation/) and the [Functional](https://www.odoo.com/documentation/user/) documentation. Both are written in [reStructuredText](http://docutils.sourceforge.net/rst.html) and open to contributions.
+
+The technical is stored inside the [`doc` folder](https://github.com/odoo/odoo/tree/9.0/doc) and the user documentation is on a different repository [odoo/documentation-user](https://github.com/odoo/documentation-user).
+
+To correct or improve the documentation, simply create a pull request with your changes on the appropriate repository.
+
 Why was my issue closed without merging?
 ----------------------------------------
 A pull request is closed when it will not be merged into odoo. This will typically happens if the fix/issue:
